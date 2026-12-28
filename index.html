@@ -2,7 +2,9 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <title>Meu Acervo — Consulta Rápida</title>
   <style>
     :root {
@@ -205,7 +207,7 @@
 
   <main>
     <div class="status">
-      <span id="countText">Carregando acervo-bluray_2.csv...</span>
+      <span id="countText">Carregando coleção...</span>
       <span id="dupInfo"></span>
     </div>
     <div class="list" id="list"></div>
@@ -216,40 +218,68 @@
 
   <script>
     const PAGE_SIZE = 60;
+    const DEFAULT_HEADERS = [
+      "Title", "Studio", "Country code", "UPC", "EAN", "ASIN",
+      "Release date", "Slipcover", "Casing", "Memorabilia",
+      "Blu-ray discs", "DVD discs", "Digital copy", "Date added",
+      "Watched", "Comment", "Retailer", "Price", "Price comment"
+    ];
+
     let items = [];
     let filtered = [];
     let shown = PAGE_SIZE;
     let activeFilter = "all";
 
-    const norm = (s) => (s || "").toString().normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim();
+    const norm = (s) => (s || "").toString().normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 
     function parseCSV(text) {
       const rows = [];
-      let row = [], cur = "", inQuotes = false;
+      let row = [];
+      let cur = "";
+      let inQuotes = false;
+
       for (let i = 0; i < text.length; i++) {
-        const ch = text[i], next = text[i + 1];
+        const ch = text[i];
+        const next = text[i + 1];
+
         if (ch === '"') {
-          if (inQuotes && next === '"') { cur += '"'; i++; }
-          else inQuotes = !inQuotes;
+          if (inQuotes && next === '"') {
+            cur += '"';
+            i++;
+          } else {
+            inQuotes = !inQuotes;
+          }
         } else if (ch === "," && !inQuotes) {
-          row.push(cur); cur = "";
-        } else if ((ch === "
-" || ch === "") && !inQuotes) {
-          if (ch === "" && next === "
-") i++;
+          row.push(cur);
+          cur = "";
+        } else if ((ch === "\n" || ch === "\r") && !inQuotes) {
+          if (ch === "\r" && next === "\n") i++;
           row.push(cur);
           if (row.some(c => c.trim() !== "")) rows.push(row);
-          row = []; cur = "";
+          row = [];
+          cur = "";
         } else {
           cur += ch;
         }
       }
-      if (cur.length || row.length) { row.push(cur); rows.push(row); }
+
+      if (cur.length || row.length) {
+        row.push(cur);
+        if (row.some(c => c.trim() !== "")) rows.push(row);
+      }
+
       if (!rows.length) return [];
-      const headers = rows[0].map(h => h.trim());
-      return rows.slice(1).map(r => {
+
+      const firstCell = norm(rows[0][0] || "");
+      const hasHeader = firstCell === "title" || firstCell === "titulo";
+      const headers = hasHeader ? rows[0].map(h => h.trim()) : DEFAULT_HEADERS;
+      const dataRows = hasHeader ? rows.slice(1) : rows;
+
+      return dataRows.map(r => {
         const obj = {};
-        headers.forEach((h, idx) => obj[h] = (r[idx] || "").trim());
+        headers.forEach((h, idx) => {
+          obj[h] = (r[idx] || "").trim();
+        });
         return obj;
       });
     }
@@ -260,13 +290,14 @@
         const key = norm(r.Title || r.title || "");
         if (key) freq.set(key, (freq.get(key) || 0) + 1);
       });
+
       return rows.map((r, idx) => {
         const title = r.Title || r.title || `Item ${idx + 1}`;
         const key = norm(title);
         const dupCount = freq.get(key) || 1;
         const bdDiscs = Number(r["Blu-ray discs"] || 0);
         const dvdDiscs = Number(r["DVD discs"] || 0);
-        const format = bdDiscs > 0 ? "Blu-ray" : (dvdDiscs > 0 ? "DVD" : "Disco");
+        const format = bdDiscs > 0 ? "Blu-ray" : (dvdDiscs > 0 ? "DVD" : "Blu-ray");
         const country = r["Country code"] || "";
         const studio = r.Studio || "";
         const release = r["Release date"] || "";
@@ -274,7 +305,7 @@
         const comment = r.Comment || "";
         const code = r.UPC || r.EAN || r.ASIN || "";
         const searchBlob = norm([title, studio, country, release, casing, comment, code, format].join(" "));
-        return { title, dupCount, format, country, studio, release, casing, comment, code, searchBlob, raw: r };
+        return { title, dupCount, format, country, studio, release, casing, comment, code, searchBlob };
       });
     }
 
@@ -292,7 +323,13 @@
     }
 
     function escapeHtml(s) {
-      return (s || "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
+      return (s || "").replace(/[&<>"']/g, m => ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        '"': "&quot;",
+        "'": "&#39;"
+      }[m]));
     }
 
     function render() {
@@ -333,7 +370,11 @@
     }
 
     document.getElementById("q").addEventListener("input", applyFilters);
-    document.getElementById("moreBtn").addEventListener("click", () => { shown += PAGE_SIZE; render(); });
+    document.getElementById("moreBtn").addEventListener("click", () => {
+      shown += PAGE_SIZE;
+      render();
+    });
+
     document.querySelectorAll(".chip").forEach(btn => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".chip").forEach(b => b.classList.remove("active"));
@@ -354,16 +395,27 @@
       reader.readAsText(file, "utf-8");
     });
 
-    fetch("acervo-bluray_2.csv")
-      .then(r => { if (!r.ok) throw new Error(); return r.text(); })
-      .then(text => {
-        items = buildItems(parseCSV(text));
-        applyFilters();
-      })
-      .catch(() => {
-        document.getElementById("countText").textContent =
-          "CSV não encontrado na pasta — toque em Carregar CSV para abrir.";
-      });
+    async function autoLoadCSV() {
+      const candidates = ["acervo-bluray_2.csv", "acervo-bluray.csv"];
+      for (const name of candidates) {
+        try {
+          const res = await fetch(name + "?v=" + Date.now());
+          if (!res.ok) continue;
+          const text = await res.text();
+          if (text && text.trim().length > 0) {
+            items = buildItems(parseCSV(text));
+            applyFilters();
+            return;
+          }
+        } catch (err) {
+          // tenta o próximo arquivo
+        }
+      }
+      document.getElementById("countText").textContent =
+        "CSV não encontrado na pasta — toque em Carregar CSV para abrir.";
+    }
+
+    autoLoadCSV();
   </script>
 </body>
 </html>
