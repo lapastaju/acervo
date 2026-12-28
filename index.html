@@ -17,7 +17,7 @@ main{max-width:1100px;margin:auto;padding:0 18px 40px}.summary{display:flex;just
 </style></head><body>
 <header><h1>MINHA COLEÇÃO</h1><p>Seu catálogo particular de DVDs e Blu-rays</p>
 <input id="q" class="search" placeholder="Buscar filme, distribuidora ou código..." autocomplete="off">
-<nav class="filters"><button class="active" data-filter="all">Todos</button><button data-filter="brand">Marcas</button><button data-filter="country">País</button></nav><div id="filterPanel" hidden style="padding:8px 0 0"><select id="filterValue" aria-label="Escolher filtro" style="width:100%;min-height:48px;border-radius:12px;padding:10px;background:#171717;color:white;border:1px solid #444"></select></div></header>
+<nav class="filters"><button class="active" data-filter="all">Todos</button><button data-filter="brand">Marcas</button><button data-filter="country">País</button></nav><div style="display:flex;gap:8px;align-items:center;margin-top:10px"><button id="exportPosters" type="button" style="min-height:38px;padding:7px 12px;border:1px solid #555;border-radius:9px;background:#171717;color:#ddd;font-size:12px">Exportar capas encontradas</button><span style="font-size:11px;color:#888">Ajuda a sincronizar os pôsteres entre aparelhos</span></div><div id="filterPanel" hidden style="padding:8px 0 0"><select id="filterValue" aria-label="Escolher filtro" style="width:100%;min-height:48px;border-radius:12px;padding:10px;background:#171717;color:white;border:1px solid #444"></select></div></header>
 <main><div class="summary"><span id="count">Carregando coleção…</span><span>CATÁLOGO</span></div><section id="grid" class="grid"></section><button id="more" class="more">Mostrar mais</button></main>
 <footer class="tmdb-credit">Imagens e informações de filmes: <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. Este produto utiliza a API do TMDB, mas não é endossado ou certificado pelo TMDB. <span id="tmdbStatus">Conectando ao TMDB…</span></footer>
 <div id="modal" class="modal"><div class="sheet"><button class="close" id="close">×</button><div id="details"></div></div></div>
@@ -26,6 +26,7 @@ const records=[{"title": "The 'Burbs", "brand": "Star Video", "country": "BR", "
 const TMDB_API_KEY='1e17eaa736081ac5d17e3b26c26e2661';
 const TMDB_IMG='https://image.tmdb.org/t/p/w500';
 const TMDB_CACHE='minhaColecaoTmdbCacheV2';
+let sharedPosters={};
 let tmdbCache={};
 try{tmdbCache=JSON.parse(localStorage.getItem(TMDB_CACHE)||'{}')}catch(e){}
 const manualTitles={"the 'burbs":"Meus Vizinhos São um Terror"};
@@ -34,6 +35,8 @@ const grid=document.getElementById('grid'),count=document.getElementById('count'
 function norm(s){return (s||'').toLocaleLowerCase('pt-BR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,' ').trim()}
 function cacheKey(title){return norm(title)}
 function saveTmdbCache(){try{localStorage.setItem(TMDB_CACHE,JSON.stringify(tmdbCache))}catch(e){}}
+async function loadSharedPosters(){try{const res=await fetch('./posters.json?v=1',{cache:'no-store'});if(!res.ok)return;const data=await res.json();sharedPosters=data&&data.posters&&typeof data.posters==='object'?data.posters:{};Object.keys(sharedPosters).forEach(k=>{if(sharedPosters[k]&&sharedPosters[k].poster_path)tmdbCache[k]=sharedPosters[k]});saveTmdbCache()}catch(e){console.warn('Base compartilhada indisponível',e)}}
+function exportPosterCache(){const payload={version:1,updated_at:new Date().toISOString(),posters:tmdbCache};const blob=new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='posters-exportados.json';document.body.append(a);a.click();a.remove();URL.revokeObjectURL(url)}
 function filtered(){return records.filter(r=>{let hay=norm([r.title,r.brand,r.country,r.barcode,r.asin].join(' '));let match=hay.includes(norm(query));if(filter==='brand'&&filterValue)match=match&&norm(r.brand)===norm(filterValue);if(filter==='country'&&filterValue)match=match&&norm(r.country)===norm(filterValue);return match})}
 function setupFilter(){const panel=document.getElementById('filterPanel'),sel=document.getElementById('filterValue');if(filter==='all'){panel.hidden=true;filterValue='';return}const vals=[...new Set(records.map(r=>filter==='brand'?r.brand:r.country).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'pt-BR'));sel.innerHTML='<option value="">'+(filter==='brand'?'Todas as marcas':'Todos os países')+'</option>'+vals.map(v=>'<option></option>').join('');[...sel.options].slice(1).forEach((o,i)=>{o.value=vals[i];o.textContent=vals[i]});panel.hidden=false;sel.value=filterValue;}
 function cleanTmdbTitle(title){
@@ -100,7 +103,7 @@ function openDetails(r){let d=document.getElementById('details');d.innerHTML='';
 document.getElementById('filterValue').addEventListener('change',e=>{filterValue=e.target.value;shown=90;render()});
 document.getElementById('q').addEventListener('input',e=>{query=e.target.value;shown=90;render()});
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('active'));b.classList.add('active');filter=b.dataset.filter;filterValue='';query='';document.getElementById('q').value='';shown=90;setupFilter();render()});
-document.getElementById('more').onclick=()=>{shown+=90;render()};document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('open');document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
-setupFilter();render();setTmdbStatus('Consultando TMDB…');
+document.getElementById('exportPosters').onclick=exportPosterCache;document.getElementById('more').onclick=()=>{shown+=90;render()};document.getElementById('close').onclick=()=>document.getElementById('modal').classList.remove('open');document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')e.currentTarget.classList.remove('open')};
+setTmdbStatus('Carregando base compartilhada…');loadSharedPosters().finally(()=>{setupFilter();render();setTmdbStatus('Base compartilhada carregada · '+Object.keys(sharedPosters).length+' capas sincronizadas; '+Object.keys(tmdbCache).length+' resultados no aparelho')});
 if('serviceWorker' in navigator && location.protocol.startsWith('http')){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}
 </script></body></html>
