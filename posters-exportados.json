@@ -1,0 +1,2980 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-28T22:46:57.012Z",
+  "posters": {
+    "8": {
+      "id": 422,
+      "title": "Oito e Meio",
+      "original_title": "8½",
+      "year": "1963",
+      "poster_path": "/nQkrZRxnvrkb6BV7ZYmdwJoFGDt.jpg",
+      "found": true
+    },
+    "10": {
+      "id": 9051,
+      "title": "Mulher Nota 10",
+      "original_title": "10",
+      "year": "1979",
+      "poster_path": "/JwGGO951BbD6opUCZcHMlA68lC.jpg",
+      "found": true
+    },
+    "21": {
+      "id": 8065,
+      "title": "Quebrando a Banca",
+      "original_title": "21",
+      "year": "2008",
+      "poster_path": "/f7XJTncIZ7x9fG6wAhmB9M41sUY.jpg",
+      "found": true
+    },
+    "54": {
+      "id": 3682,
+      "title": "Studio 54",
+      "original_title": "54",
+      "year": "1998",
+      "poster_path": "/h9cBNxRfpX8JGJuy7R6YN4PStKC.jpg",
+      "found": true
+    },
+    "300": {
+      "id": 1271,
+      "title": "300",
+      "original_title": "300",
+      "year": "2007",
+      "poster_path": "/auVn38xLZRTlogkwFuS4Ikeiwrl.jpg",
+      "found": true
+    },
+    "360": {
+      "id": 89455,
+      "title": "360: A vida é um círculo perfeito",
+      "original_title": "360",
+      "year": "2012",
+      "poster_path": "/xzI3p0c2oFRMx5fYQg2BoQzYCE0.jpg",
+      "found": true
+    },
+    "1917": {
+      "id": 530915,
+      "title": "1917",
+      "original_title": "1917",
+      "year": "2019",
+      "poster_path": "/m6VVgmwNdOWvLo8nlheLPQU5wr7.jpg",
+      "found": true
+    },
+    "2012": {
+      "id": 14161,
+      "title": "2012",
+      "original_title": "2012",
+      "year": "2009",
+      "poster_path": "/3OyC6YVOrTqXpSjgXQ1L8LDrUFp.jpg",
+      "found": true
+    },
+    "the 15 17 to paris": {
+      "id": 453201,
+      "title": "15h17: Trem Para Paris",
+      "original_title": "The 15:17 to Paris",
+      "year": "2018",
+      "poster_path": "/bLfcN4pTbG78sxS4rQGciJCoNAb.jpg",
+      "found": true
+    },
+    "127 hours": {
+      "id": 44115,
+      "title": "127 Horas",
+      "original_title": "127 Hours",
+      "year": "2010",
+      "poster_path": "/fONsBTZIDqxMfHwlfUcCAb8ubr1.jpg",
+      "found": true
+    },
+    "12 years a slave": {
+      "id": 76203,
+      "title": "12 Anos de Escravidão",
+      "original_title": "12 Years a Slave",
+      "year": "2013",
+      "poster_path": "/o5t8fqcNDyfojYwwlECZEgyD96T.jpg",
+      "found": true
+    },
+    "500 days of summer": {
+      "id": 19913,
+      "title": "(500) Dias com Ela",
+      "original_title": "(500) Days of Summer",
+      "year": "2009",
+      "poster_path": "/lYA0g5vS43u9fqzoqOhA2sKwi0z.jpg",
+      "found": true
+    },
+    "2 coelhos": {
+      "id": 102784,
+      "title": "2 Coelhos",
+      "original_title": "2 Coelhos",
+      "year": "2012",
+      "poster_path": "/iVX3VNB4Zi0kS1Zw24BKQhiuBtl.jpg",
+      "found": true
+    },
+    "a lenda de valhalla thor 3d": {
+      "title": "A Lenda de Valhalla - Thor 3D",
+      "original_title": "A Lenda de Valhalla - Thor 3D",
+      "poster_path": null,
+      "found": false
+    },
+    "2001 a space odyssey": {
+      "id": 62,
+      "title": "2001: Uma Odisséia no Espaço",
+      "original_title": "2001: A Space Odyssey",
+      "year": "1968",
+      "poster_path": "/pVCmLuATJ0lQs4Vx1zUJUN0if2A.jpg",
+      "found": true
+    },
+    "22 jump street": {
+      "id": 187017,
+      "title": "Anjos da Lei 2",
+      "original_title": "22 Jump Street",
+      "year": "2014",
+      "poster_path": "/x6WSL1FmxCswB08Vkz19yoXs56l.jpg",
+      "found": true
+    },
+    "the burbs": {
+      "id": 11974,
+      "title": "Meus Vizinhos São um Terror",
+      "original_title": "The 'Burbs",
+      "year": "1989",
+      "poster_path": "/8zcC3YIyajlm2A4sYp4WHNiI1An.jpg",
+      "found": true
+    },
+    "21 jump street": {
+      "id": 64688,
+      "title": "Anjos da Lei",
+      "original_title": "21 Jump Street",
+      "year": "2012",
+      "poster_path": "/rVQmXioizm9bJJlYT03wEHU24h6.jpg",
+      "found": true
+    },
+    "21 over": {
+      "id": 107811,
+      "title": "Finalmente 18",
+      "original_title": "21 & Over",
+      "year": "2013",
+      "poster_path": "/7EnsavgdNdj7mz5I37y5f1x1m5o.jpg",
+      "found": true
+    },
+    "88 minutes": {
+      "id": 3489,
+      "title": "88 Minutos",
+      "original_title": "88 Minutes",
+      "year": "2007",
+      "poster_path": "/wrjpIzURUZ0RagjSh5uiujMPLLC.jpg",
+      "found": true
+    },
+    "a sombra e a escuridao edicao de colecionador": {
+      "title": "A Sombra e a Escuridão - Edição de Colecionador",
+      "original_title": "A Sombra e a Escuridão - Edição de Colecionador",
+      "poster_path": null,
+      "found": false
+    },
+    "ace ventura pet detective": {
+      "id": 3049,
+      "title": "Ace Ventura: Um Detetive Diferente",
+      "original_title": "Ace Ventura: Pet Detective",
+      "year": "1994",
+      "poster_path": "/xcxU6P1Yts1cugEKZg67IBtoh5J.jpg",
+      "found": true
+    },
+    "batteries not included": {
+      "id": 11548,
+      "title": "O Milagre Veio do Espaço",
+      "original_title": "*batteries not included",
+      "year": "1987",
+      "poster_path": "/wvZtGm6gndgIr2vOQ4T8z2rGh0V.jpg",
+      "found": true
+    },
+    "10 things i hate about you": {
+      "id": 4951,
+      "title": "10 Coisas Que Eu Odeio em Você",
+      "original_title": "10 Things I Hate About You",
+      "year": "1999",
+      "poster_path": "/lRy6impzDHOqTX3A2T5dxI6Lwfu.jpg",
+      "found": true
+    },
+    "the 9th life of louis drax": {
+      "id": 294795,
+      "title": "A Nona Vida de Louis Drax",
+      "original_title": "The 9th Life of Louis Drax",
+      "year": "2016",
+      "poster_path": "/34UHgM8LPxdTi28RP95zELPD24z.jpg",
+      "found": true
+    },
+    "10 cloverfield lane": {
+      "id": 333371,
+      "title": "Rua Cloverfield, 10",
+      "original_title": "10 Cloverfield Lane",
+      "year": "2016",
+      "poster_path": "/dWcbB4mx56lYudDYt3CRllNi5SZ.jpg",
+      "found": true
+    },
+    "abraham lincoln vampire hunter 3d": {
+      "id": 72331,
+      "title": "Abraham Lincoln: Caçador de Vampiros",
+      "original_title": "Abraham Lincoln: Vampire Hunter",
+      "year": "2012",
+      "poster_path": "/kGirAQQmPAwezKRfjU7f60Pmtst.jpg",
+      "found": true
+    },
+    "albert nobbs": {
+      "id": 73873,
+      "title": "Albert Nobbs",
+      "original_title": "Albert Nobbs",
+      "year": "2011",
+      "poster_path": "/hWMYaSb0ypEGnomdHdZ6fkRJN9d.jpg",
+      "found": true
+    },
+    "os 12 macacos": {
+      "id": 63,
+      "title": "Os 12 Macacos",
+      "original_title": "Twelve Monkeys",
+      "year": "1995",
+      "poster_path": "/iqwq8DOZFwcEIChbuAXCWIdThJT.jpg",
+      "found": true
+    },
+    "ajami": {
+      "id": 24424,
+      "title": "Ajami",
+      "original_title": "עג'מי",
+      "year": "2009",
+      "poster_path": "/qQ8KY7e8O5U4HXX0JPJDM0JI39S.jpg",
+      "found": true
+    },
+    "ain t them bodies saints": {
+      "id": 152748,
+      "title": "Amor Fora da Lei",
+      "original_title": "Ain't Them Bodies Saints",
+      "year": "2013",
+      "poster_path": "/zV8ryjrhjpD08RneaWuviLzk8w5.jpg",
+      "found": true
+    },
+    "the addams family addams family values": {
+      "id": 2758,
+      "title": "A Família Addams 2",
+      "original_title": "Addams Family Values",
+      "year": "1993",
+      "poster_path": "/4OcwSxm47cmxT04MyGgI8aBfTlZ.jpg",
+      "found": true
+    },
+    "alexander and the terrible horrible no good very bad day": {
+      "id": 218778,
+      "title": "Alexandre e o Dia Terrível, Horrível, Espantoso e Horroroso",
+      "original_title": "Alexander and the Terrible, Horrible, No Good, Very Bad Day",
+      "year": "2014",
+      "poster_path": "/7DhdFeIxE9zCnjF7qGkjNxHQIr9.jpg",
+      "found": true
+    },
+    "4 film favorites action thrillers": {
+      "title": "4 Film Favorites: Action Thrillers",
+      "original_title": "4 Film Favorites: Action Thrillers",
+      "poster_path": null,
+      "found": false
+    },
+    "4 film favorites batman collection": {
+      "title": "4 Film Favorites: Batman Collection",
+      "original_title": "4 Film Favorites: Batman Collection",
+      "poster_path": null,
+      "found": false
+    },
+    "the 400 blows": {
+      "id": 147,
+      "title": "Os Incompreendidos",
+      "original_title": "Les Quatre Cents Coups",
+      "year": "1959",
+      "poster_path": "/wHITh5qpAZr9e9Q7mtxXYReJxt2.jpg",
+      "found": true
+    },
+    "the adventures of tintin the secret of the unicorn 3d": {
+      "id": 17578,
+      "title": "As Aventuras de Tintim",
+      "original_title": "The Adventures of Tintin",
+      "year": "2011",
+      "poster_path": "/lSzqfKyzb7nRCZ3qihPhdspZeMA.jpg",
+      "found": true
+    },
+    "50 first dates": {
+      "id": 1824,
+      "title": "Como Se Fosse a Primeira Vez",
+      "original_title": "50 First Dates",
+      "year": "2004",
+      "poster_path": "/h0st50VJ755VG1kzSc2FgwtDHdk.jpg",
+      "found": true
+    },
+    "the 6 degrees collection": {
+      "title": "The 6 Degrees Collection",
+      "original_title": "The 6 Degrees Collection",
+      "poster_path": null,
+      "found": false
+    },
+    "8 mile": {
+      "id": 65,
+      "title": "8 Mile: Rua das Ilusões",
+      "original_title": "8 Mile",
+      "year": "2002",
+      "poster_path": "/86CyysIw6WvboRPN8qrjCP0M0nS.jpg",
+      "found": true
+    },
+    "7 seconds": {
+      "id": 9721,
+      "title": "7 Segundos",
+      "original_title": "7 Seconds",
+      "year": "2005",
+      "poster_path": "/mnm2lbuQxkRJhg135Jwb5dicJVZ.jpg",
+      "found": true
+    },
+    "ace ventura when nature calls": {
+      "id": 9273,
+      "title": "Ace Ventura 2: Um Maluco na África",
+      "original_title": "Ace Ventura: When Nature Calls",
+      "year": "1995",
+      "poster_path": "/2TmlbjEQ6DFWI2YFrS4MTmgIWOs.jpg",
+      "found": true
+    },
+    "the addams family 2": {
+      "id": 639721,
+      "title": "A Família Addams 2: Pé na Estrada",
+      "original_title": "The Addams Family 2",
+      "year": "2021",
+      "poster_path": "/kGSZSlmJqshcxh6Usgx9Um0utK0.jpg",
+      "found": true
+    },
+    "the adjustment bureau": {
+      "id": 38050,
+      "title": "Os Agentes do Destino",
+      "original_title": "The Adjustment Bureau",
+      "year": "2011",
+      "poster_path": "/cvepcobwgtLwCplwBihcvlgqd0A.jpg",
+      "found": true
+    },
+    "ad astra": {
+      "id": 419704,
+      "title": "Ad Astra - Rumo às Estrelas",
+      "original_title": "Ad Astra",
+      "year": "2019",
+      "poster_path": "/wigZBAmNrIhxp2FNGOROUAeHvdh.jpg",
+      "found": true
+    },
+    "the adventures of baron munchausen": {
+      "id": 14506,
+      "title": "As Aventuras do Barão Munchausen",
+      "original_title": "The Adventures of Baron Munchausen",
+      "year": "1988",
+      "poster_path": "/dJDzcGDRQwrGs1h3fhcdjUJaoyg.jpg",
+      "found": true
+    },
+    "the act of killing": {
+      "id": 123678,
+      "title": "O Ato de Matar",
+      "original_title": "The Act of Killing",
+      "year": "2012",
+      "poster_path": "/sp5B7Tz5ttsgOLnIlCP5uEhtesI.jpg",
+      "found": true
+    },
+    "adoration": {
+      "id": 111190,
+      "title": "Amor Sem Pecado",
+      "original_title": "Adoration",
+      "year": "2013",
+      "poster_path": "/l6J9daf1FXV5AsobozkoFn3zTEn.jpg",
+      "found": true
+    },
+    "the adventures of priscilla queen of the desert": {
+      "id": 2759,
+      "title": "Priscilla, a Rainha do Deserto",
+      "original_title": "The Adventures of Priscilla, Queen of the Desert",
+      "year": "1994",
+      "poster_path": "/4owxaljayRzWiXecgcN1PHfU6Ry.jpg",
+      "found": true
+    },
+    "ainda estou aqui": {
+      "id": 1000837,
+      "title": "Ainda Estou Aqui",
+      "original_title": "Ainda Estou Aqui",
+      "year": "2024",
+      "poster_path": "/zNAw7jK8bwCK56rIW676pdgkwhd.jpg",
+      "found": true
+    },
+    "300 rise of an empire": {
+      "id": 53182,
+      "title": "300: A Ascensão do Império",
+      "original_title": "300: Rise of an Empire",
+      "year": "2014",
+      "poster_path": "/dSCFqaPcByXMEl6IEWxWW03bhmk.jpg",
+      "found": true
+    },
+    "27 dresses": {
+      "id": 6557,
+      "title": "Vestida para Casar",
+      "original_title": "27 Dresses",
+      "year": "2008",
+      "poster_path": "/8ojSQ3BLHVORyOxYmNJROonWivX.jpg",
+      "found": true
+    },
+    "30 days of night": {
+      "id": 4513,
+      "title": "30 Dias de Noite",
+      "original_title": "30 Days of Night",
+      "year": "2007",
+      "poster_path": "/tbG7VEn5dZZQAjSNCPMAHzpf4GQ.jpg",
+      "found": true
+    },
+    "after hours": {
+      "id": 10843,
+      "title": "Depois de Horas",
+      "original_title": "After Hours",
+      "year": "1985",
+      "poster_path": "/a8cykn2DbXdeE7hSqzBtVhPjOUn.jpg",
+      "found": true
+    },
+    "a i artificial intelligence": {
+      "id": 644,
+      "title": "A.I.: Inteligência Artificial",
+      "original_title": "A.I. Artificial Intelligence",
+      "year": "2001",
+      "poster_path": "/4dA35CjbquEvF3t7aevWv9zHEyI.jpg",
+      "found": true
+    },
+    "about a boy": {
+      "id": 245,
+      "title": "Um Grande Garoto",
+      "original_title": "About a Boy",
+      "year": "2002",
+      "poster_path": "/38idKGSXqTUUMy0gqbUfmNOBhwh.jpg",
+      "found": true
+    },
+    "about time": {
+      "id": 122906,
+      "title": "Questão de Tempo",
+      "original_title": "About Time",
+      "year": "2013",
+      "poster_path": "/uqEzxvGDYNzoQE7rayv7gRXBomt.jpg",
+      "found": true
+    },
+    "about last night": {
+      "id": 18169,
+      "title": "Sobre Ontem a Noite",
+      "original_title": "About Last Night...",
+      "year": "1986",
+      "poster_path": "/696bUCQYnDWjotnoTpmO2pkNiWO.jpg",
+      "found": true
+    },
+    "30 minutes or less": {
+      "id": 62206,
+      "title": "30 Minutos ou Menos",
+      "original_title": "30 Minutes or Less",
+      "year": "2011",
+      "poster_path": "/6u1Q1Y3yNGDBCkD8UQ5yVp6KYx9.jpg",
+      "found": true
+    },
+    "l age des tenebres": {
+      "id": 24173,
+      "title": "A Era da Inocência",
+      "original_title": "L'âge des ténèbres",
+      "year": "2007",
+      "poster_path": "/3KznKiEbbspSkuNrKL1d3IQUfM5.jpg",
+      "found": true
+    },
+    "the abyss": {
+      "id": 2756,
+      "title": "O Segredo do Abismo",
+      "original_title": "The Abyss",
+      "year": "1989",
+      "poster_path": "/iUmlHbK05F38QNnVDTDXa5qXFgF.jpg",
+      "found": true
+    },
+    "the accountant": {
+      "id": 302946,
+      "title": "O Contador",
+      "original_title": "The Accountant",
+      "year": "2016",
+      "poster_path": "/vgJt4ADIjm5U2y3oPLu6kXEXOCY.jpg",
+      "found": true
+    },
+    "10 000 b c": {
+      "id": 7840,
+      "title": "10.000 A.C.",
+      "original_title": "10,000 BC",
+      "year": "2008",
+      "poster_path": "/yS9WxbISOCzucj7484IohnrBr5b.jpg",
+      "found": true
+    },
+    "12 angry men": {
+      "id": 389,
+      "title": "12 Homens e uma Sentença",
+      "original_title": "12 Angry Men",
+      "year": "1957",
+      "poster_path": "/aiHIhV8c45FzIlbqYlswrrNyQD6.jpg",
+      "found": true
+    },
+    "10 years": {
+      "id": 58547,
+      "title": "10 Anos de Pura Amizade",
+      "original_title": "10 Years",
+      "year": "2012",
+      "poster_path": "/mxHwFDH0HlAZjVAnX0gd619Bahk.jpg",
+      "found": true
+    },
+    "across the universe": {
+      "id": 4688,
+      "title": "Através do Universo",
+      "original_title": "Across the Universe",
+      "year": "2007",
+      "poster_path": "/2XMnFYQqRUnfUnV1nUnzZTuxDSy.jpg",
+      "found": true
+    },
+    "the 5th wave": {
+      "id": 299687,
+      "title": "A 5ª Onda",
+      "original_title": "The 5th Wave",
+      "year": "2016",
+      "poster_path": "/oIWVwUKWcSiaBahE8NbiFfHVmiY.jpg",
+      "found": true
+    },
+    "101 dalmatians": {
+      "id": 11674,
+      "title": "101 Dálmatas",
+      "original_title": "101 Dalmatians",
+      "year": "1996",
+      "poster_path": "/aq0MURghFbEKgHYGWyurtuwGzdx.jpg",
+      "found": true
+    },
+    "alexander": {
+      "id": 1966,
+      "title": "Alexandre",
+      "original_title": "Alexander",
+      "year": "2004",
+      "poster_path": "/lu55rlKDCHymiBRgcxxTjZpe5gU.jpg",
+      "found": true
+    },
+    "akira": {
+      "id": 149,
+      "title": "Akira",
+      "original_title": "AKIRA",
+      "year": "1988",
+      "poster_path": "/tbwwTQ3EqSdotbQ3ZcIl6vKBv7q.jpg",
+      "found": true
+    },
+    "3 10 to yuma": {
+      "id": 5176,
+      "title": "Os Indomáveis",
+      "original_title": "3:10 to Yuma",
+      "year": "2007",
+      "poster_path": "/6v1AUIbQcy8rQd0g9RzUSx9PcGT.jpg",
+      "found": true
+    },
+    "47 ronin": {
+      "id": 64686,
+      "title": "47 Ronins",
+      "original_title": "47 Ronin",
+      "year": "2013",
+      "poster_path": "/wSqCUJRW8HMnLSfTpUMKGHjPe5h.jpg",
+      "found": true
+    },
+    "the ages of love": {
+      "id": 58219,
+      "title": "As Idades do Amor",
+      "original_title": "Manuale d'amore 3",
+      "year": "2011",
+      "poster_path": "/16xO296qvrx9xqpk0aDGPPrI4g.jpg",
+      "found": true
+    },
+    "aftershock": {
+      "id": 123103,
+      "title": "Aftershock",
+      "original_title": "Aftershock",
+      "year": "2012",
+      "poster_path": "/jbPqPMbJbhFttJy2joNVsO7a7Po.jpg",
+      "found": true
+    },
+    "the aftermath": {
+      "id": 433502,
+      "title": "Consequências",
+      "original_title": "The Aftermath",
+      "year": "2019",
+      "poster_path": "/u92tB5bowfcEynSpAWOQ4OTbmd1.jpg",
+      "found": true
+    },
+    "the age of innocence": {
+      "id": 10436,
+      "title": "A Época da Inocência",
+      "original_title": "The Age of Innocence",
+      "year": "1993",
+      "poster_path": "/kRaBq7usRqEqu4MAYMVunSmvxuB.jpg",
+      "found": true
+    },
+    "adaptation": {
+      "id": 2757,
+      "title": "Adaptação.",
+      "original_title": "Adaptation.",
+      "year": "2002",
+      "poster_path": "/rbVczZMHp7nUnXi6na6r0wt3m2v.jpg",
+      "found": true
+    },
+    "after earth": {
+      "id": 82700,
+      "title": "Depois da Terra",
+      "original_title": "After Earth",
+      "year": "2013",
+      "poster_path": "/1Kcjf0DXimg44Z1bEuzXUjJHNqi.jpg",
+      "found": true
+    },
+    "aladdin": {
+      "id": 812,
+      "title": "Aladdin",
+      "original_title": "Aladdin",
+      "year": "1992",
+      "poster_path": "/eLFfl7vS8dkeG1hKp5mwbm37V83.jpg",
+      "found": true
+    },
+    "agora": {
+      "id": 26428,
+      "title": "Alexandria",
+      "original_title": "Agora",
+      "year": "2009",
+      "poster_path": "/tDOnF4AQT8t91oXpA1lkcTQdCTc.jpg",
+      "found": true
+    },
+    "50 50": {
+      "id": 40807,
+      "title": "50%",
+      "original_title": "50/50",
+      "year": "2011",
+      "poster_path": "/8kTpREFwHiBZx9dIzBKVAveZa5h.jpg",
+      "found": true
+    },
+    "a mosca": {
+      "id": 1884186,
+      "title": "a mosca",
+      "original_title": "a mosca",
+      "year": "2023",
+      "poster_path": "/5yRMQs170d0Vfx10S2rmZbw7qBU.jpg",
+      "found": true
+    },
+    "11 11 11": {
+      "id": 51248,
+      "title": "11-11-11",
+      "original_title": "11-11-11",
+      "year": "2011",
+      "poster_path": "/t6Wd9gY6e1yJVVXRtgICFqwieyu.jpg",
+      "found": true
+    },
+    "a maldicao": {
+      "id": 1209601,
+      "title": "A MALDIÇÃO",
+      "original_title": "A MALDIÇÃO",
+      "year": "2020",
+      "poster_path": "/xr3yv2xxuk8INHjC93ZrSk8qi4C.jpg",
+      "found": true
+    },
+    "os amantes passageiros": {
+      "id": 144789,
+      "title": "Os Amantes Passageiros",
+      "original_title": "Los amantes pasajeros",
+      "year": "2013",
+      "poster_path": "/kkMvcLWHHQh2NrJp4FUC2rdSuPy.jpg",
+      "found": true
+    },
+    "american beauty": {
+      "id": 14,
+      "title": "Beleza Americana",
+      "original_title": "American Beauty",
+      "year": "1999",
+      "poster_path": "/9PJKsH7Btz2xjYIvLLtJ7qcJlL3.jpg",
+      "found": true
+    },
+    "o alvo": {
+      "id": 2019,
+      "title": "O Alvo",
+      "original_title": "Hard Target",
+      "year": "1993",
+      "poster_path": "/eHASAVtGAblqJ5yk3jgccDLjYwa.jpg",
+      "found": true
+    },
+    "the amazing spider man 3d": {
+      "id": 102382,
+      "title": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
+      "original_title": "The Amazing Spider-Man 2",
+      "year": "2014",
+      "poster_path": "/cyMz4OfmNqpuQ02QQOQCbGxQjwK.jpg",
+      "found": true
+    },
+    "the amazing spider man 2 3d": {
+      "id": 102382,
+      "title": "O Espetacular Homem-Aranha 2: A Ameaça de Electro",
+      "original_title": "The Amazing Spider-Man 2",
+      "year": "2014",
+      "poster_path": "/cyMz4OfmNqpuQ02QQOQCbGxQjwK.jpg",
+      "found": true
+    },
+    "alvin and the chipmunks the road chip": {
+      "id": 258509,
+      "title": "Alvin e os Esquilos: Na Estrada",
+      "original_title": "Alvin and the Chipmunks: The Road Chip",
+      "year": "2015",
+      "poster_path": "/1XuMjOFkfSpMz0ID6SSG2ISawVP.jpg",
+      "found": true
+    },
+    "all the president s men": {
+      "id": 891,
+      "title": "Todos os Homens do Presidente",
+      "original_title": "All the President's Men",
+      "year": "1976",
+      "poster_path": "/sQRe2BEOT7eqslDEUuZT23S2vAc.jpg",
+      "found": true
+    },
+    "along came polly": {
+      "id": 5966,
+      "title": "Quero Ficar Com Polly",
+      "original_title": "Along Came Polly",
+      "year": "2004",
+      "poster_path": "/tWe964ouAeuAmntQKn1rG8jMBre.jpg",
+      "found": true
+    },
+    "alvin and the chipmunks the squeakquel": {
+      "id": 23398,
+      "title": "Alvin e os Esquilos 2",
+      "original_title": "Alvin and the Chipmunks: The Squeakquel",
+      "year": "2009",
+      "poster_path": "/9L9Cgl6VUlHrnjcJCBj0S338Kuo.jpg",
+      "found": true
+    },
+    "amadeus": {
+      "id": 279,
+      "title": "Amadeus",
+      "original_title": "Amadeus",
+      "year": "1984",
+      "poster_path": "/8YKjrBwZjaudr4IsVg9U0ZNC8si.jpg",
+      "found": true
+    },
+    "ambulance": {
+      "id": 763285,
+      "title": "Ambulância: Um Dia de Crime",
+      "original_title": "Ambulance",
+      "year": "2022",
+      "poster_path": "/mjnCUdITw3wqNmdzv1YpxgAVWrz.jpg",
+      "found": true
+    },
+    "almost famous": {
+      "id": 786,
+      "title": "Quase Famosos",
+      "original_title": "Almost Famous",
+      "year": "2000",
+      "poster_path": "/mgHxgT0TKaFBv3cAIMxAxe8lR6z.jpg",
+      "found": true
+    },
+    "all good things": {
+      "id": 46503,
+      "title": "Entre Segredos e Mentiras",
+      "original_title": "All Good Things",
+      "year": "2010",
+      "poster_path": "/ofkCNLhuLy3IWlFFK6Oh1VSmwyl.jpg",
+      "found": true
+    },
+    "alvin and the chipmunks 3 chipwrecked": {
+      "id": 55301,
+      "title": "Alvin e os Esquilos 3",
+      "original_title": "Alvin and the Chipmunks: Chipwrecked",
+      "year": "2011",
+      "poster_path": "/1yk43x6M0PAq7tVsksOIcWi9k3Y.jpg",
+      "found": true
+    },
+    "all about eve": {
+      "id": 705,
+      "title": "A Malvada",
+      "original_title": "All About Eve",
+      "year": "1950",
+      "poster_path": "/cynMuhUnJgF3aCaKtR8aFTuElrF.jpg",
+      "found": true
+    },
+    "allegiant": {
+      "id": 262504,
+      "title": "A Série Divergente: Convergente",
+      "original_title": "Allegiant",
+      "year": "2016",
+      "poster_path": "/cAYhVm44sofmqaEGuQl4j5RL62S.jpg",
+      "found": true
+    },
+    "all is lost": {
+      "id": 152747,
+      "title": "Até o Fim",
+      "original_title": "All Is Lost",
+      "year": "2013",
+      "poster_path": "/sRprNtSwFQFWGR3k8hwuq86HyNJ.jpg",
+      "found": true
+    },
+    "amelie": {
+      "id": 891850,
+      "title": "Amélie",
+      "original_title": "Amélie",
+      "year": "2021",
+      "poster_path": "/xMl2byt1R4fqGrG52fT2emLG3d0.jpg",
+      "found": true
+    },
+    "allied": {
+      "id": 369885,
+      "title": "Aliados",
+      "original_title": "Allied",
+      "year": "2016",
+      "poster_path": "/57FDGagZiTxJdj56605UJM9cY4D.jpg",
+      "found": true
+    },
+    "american gangster": {
+      "id": 4982,
+      "title": "O Gângster",
+      "original_title": "American Gangster",
+      "year": "2007",
+      "poster_path": "/Avd0i7NPlt3w4z1pJFlc0jYbqWu.jpg",
+      "found": true
+    },
+    "the american": {
+      "id": 27579,
+      "title": "Um Homem Misterioso",
+      "original_title": "The American",
+      "year": "2010",
+      "poster_path": "/hPdrnldwY8Ds7ToYz259zQONBzI.jpg",
+      "found": true
+    },
+    "alvin and the chipmunks": {
+      "id": 6477,
+      "title": "Alvin e os Esquilos",
+      "original_title": "Alvin and the Chipmunks",
+      "year": "2007",
+      "poster_path": "/o2WoeYJv9ISS9bw0kKD2cvmg9xN.jpg",
+      "found": true
+    },
+    "amores perros": {
+      "id": 55,
+      "title": "Amores Brutos",
+      "original_title": "Amores perros",
+      "year": "2000",
+      "poster_path": "/tw6q0EFcpr2SbPJAbfQK69ZUk0O.jpg",
+      "found": true
+    },
+    "an american werewolf in london": {
+      "id": 814,
+      "title": "Um Lobisomem Americano em Londres",
+      "original_title": "An American Werewolf in London",
+      "year": "1981",
+      "poster_path": "/sfYUcV6iSH4DLVUtLYQ1wViBSw6.jpg",
+      "found": true
+    },
+    "anderson silva like water": {
+      "id": 92117,
+      "title": "Anderson Silva: Como Água",
+      "original_title": "Like Water",
+      "year": "2011",
+      "poster_path": "/eKuMdSF7ULjI9o6IPCuMIr3Lnet.jpg",
+      "found": true
+    },
+    "amor a queima roupa": {
+      "id": 319,
+      "title": "Amor à Queima-Roupa",
+      "original_title": "True Romance",
+      "year": "1993",
+      "poster_path": "/6blj0i7LbjMtpYW0UlqYILk5Gj.jpg",
+      "found": true
+    },
+    "alien anthology": {
+      "id": 154780,
+      "title": "The Alien Anthology - Making of & The Archives",
+      "original_title": "The Alien Anthology - Making of & The Archives",
+      "year": "2010",
+      "poster_path": "/ohig3Z6CWkcp6Q7zPelVFpQ4j5M.jpg",
+      "found": true
+    },
+    "american history x": {
+      "id": 73,
+      "title": "A Outra História Americana",
+      "original_title": "American History X",
+      "year": "1998",
+      "poster_path": "/hgvKHv8d9bQEiQV5JE8nx0I2zhr.jpg",
+      "found": true
+    },
+    "alien covenant": {
+      "id": 126889,
+      "title": "Alien: Covenant",
+      "original_title": "Alien: Covenant",
+      "year": "2017",
+      "poster_path": "/wm8L1D3YMT0auLQiPXY3H1CUDg8.jpg",
+      "found": true
+    },
+    "alfred hitchcock the masterpiece collection": {
+      "title": "Alfred Hitchcock: The Masterpiece Collection",
+      "original_title": "Alfred Hitchcock: The Masterpiece Collection",
+      "poster_path": null,
+      "found": false
+    },
+    "the angriest man in brooklyn": {
+      "id": 152790,
+      "title": "O Que Fazer?",
+      "original_title": "The Angriest Man in Brooklyn",
+      "year": "2014",
+      "poster_path": "/gCMPVUflVjnxcmRbwrH9yx8gvFv.jpg",
+      "found": true
+    },
+    "animals united": {
+      "id": 50135,
+      "title": "Animais Unidos Jamais Serão Vencidos",
+      "original_title": "Konferenz der Tiere",
+      "year": "2010",
+      "poster_path": "/5SuOYTxp8fx2Wt4pVVp7R2qzzbM.jpg",
+      "found": true
+    },
+    "american pie a primeira vez e inesquecivel edicao de colecionador": {
+      "id": 2105,
+      "title": "American Pie: A Primeira Vez é Inesquecível",
+      "original_title": "American Pie",
+      "year": "1999",
+      "poster_path": "/4GxuPJxUcArRpfBGJL6BG3B4Cb9.jpg",
+      "found": true
+    },
+    "anger management": {
+      "id": 9506,
+      "title": "Tratamento de Choque",
+      "original_title": "Anger Management",
+      "year": "2003",
+      "poster_path": "/JJNO1aXRF6K8mmdO7erTnXjJ40.jpg",
+      "found": true
+    },
+    "american graffiti": {
+      "id": 838,
+      "title": "Loucuras de Verão",
+      "original_title": "American Graffiti",
+      "year": "1973",
+      "poster_path": "/nuTqifFwXdGeTOzpWQwFtzDw5KF.jpg",
+      "found": true
+    },
+    "anatomy of a fall": {
+      "id": 915935,
+      "title": "Anatomia de uma Queda",
+      "original_title": "Anatomie d'une chute",
+      "year": "2023",
+      "poster_path": "/woXYl0DJTx6TsfYWPkSfNHTsoOx.jpg",
+      "found": true
+    },
+    "american hustle": {
+      "id": 168672,
+      "title": "Trapaça",
+      "original_title": "American Hustle",
+      "year": "2013",
+      "poster_path": "/hDvBteFNrro6e4UdHBenC0hbDio.jpg",
+      "found": true
+    },
+    "apollo 18": {
+      "id": 50357,
+      "title": "Apollo 18",
+      "original_title": "Apollo 18",
+      "year": "2011",
+      "poster_path": "/a9EPf0iGlIVF8EeUgOXlAUaoWM.jpg",
+      "found": true
+    },
+    "american gigolo": {
+      "id": 2768,
+      "title": "Gigolô Americano",
+      "original_title": "American Gigolo",
+      "year": "1980",
+      "poster_path": "/qTIm3Ii62foR0i4rCdtOB6SNrkn.jpg",
+      "found": true
+    },
+    "analyze this analyze that": {
+      "title": "Analyze This / Analyze That",
+      "original_title": "Analyze This / Analyze That",
+      "poster_path": null,
+      "found": false
+    },
+    "apocalypse now 4k": {
+      "title": "Apocalypse Now 4K",
+      "original_title": "Apocalypse Now 4K",
+      "poster_path": null,
+      "found": false
+    },
+    "the angry birds movie 3d": {
+      "id": 153518,
+      "title": "Angry Birds: O Filme",
+      "original_title": "The Angry Birds Movie",
+      "year": "2016",
+      "poster_path": "/awL1XD7ukn3Lg3GDJDyP3MZwyz8.jpg",
+      "found": true
+    },
+    "anomalisa": {
+      "id": 291270,
+      "title": "Anomalisa",
+      "original_title": "Anomalisa",
+      "year": "2015",
+      "poster_path": "/4DJ1zNr4Y6q7zQ27goEYla46VdO.jpg",
+      "found": true
+    },
+    "antonioni essencial": {
+      "title": "Antonioni Essencial",
+      "original_title": "Antonioni Essencial",
+      "poster_path": null,
+      "found": false
+    },
+    "ant man and the wasp": {
+      "id": 363088,
+      "title": "Homem-Formiga e a Vespa",
+      "original_title": "Ant-Man and the Wasp",
+      "year": "2018",
+      "poster_path": "/5BKRuGVxx8qsB7WGSJ0oWRCHsgN.jpg",
+      "found": true
+    },
+    "annabelle creation": {
+      "id": 396422,
+      "title": "Annabelle 2: A Criação do Mal",
+      "original_title": "Annabelle: Creation",
+      "year": "2017",
+      "poster_path": "/AtlcH0f8mEQGKVIBSgV4GgkTZMr.jpg",
+      "found": true
+    },
+    "any given sunday": {
+      "id": 9563,
+      "title": "Um Domingo Qualquer",
+      "original_title": "Any Given Sunday",
+      "year": "1999",
+      "poster_path": "/iXOt14U0DU7Fe87WdiAXzzACJW5.jpg",
+      "found": true
+    },
+    "american sniper": {
+      "id": 190859,
+      "title": "Sniper Americano",
+      "original_title": "American Sniper",
+      "year": "2014",
+      "poster_path": "/mAXzc2oDTTYcnn6IGHlSXvmXloG.jpg",
+      "found": true
+    },
+    "apocalypse now": {
+      "id": 28,
+      "title": "Apocalypse Now",
+      "original_title": "Apocalypse Now",
+      "year": "1979",
+      "poster_path": "/veXttPnNe8EZulvmeGTyDUrG9T4.jpg",
+      "found": true
+    },
+    "anonymus": {
+      "id": 1884275,
+      "title": "ANONYMUS",
+      "original_title": "ANONYMUS",
+      "year": "2023",
+      "poster_path": "/hC4xAsyKDJZLICNYe1eCmFlScI5.jpg",
+      "found": true
+    },
+    "annie hall": {
+      "id": 703,
+      "title": "Noivo Neurótico, Noiva Nervosa",
+      "original_title": "Annie Hall",
+      "year": "1977",
+      "poster_path": "/u6N75JTpwdBJeQwCkNz9E05Yuj0.jpg",
+      "found": true
+    },
+    "annabelle comes home": {
+      "id": 521029,
+      "title": "Annabelle 3: De Volta para Casa",
+      "original_title": "Annabelle Comes Home",
+      "year": "2019",
+      "poster_path": "/xQesP4oRskVR8fUMvilhY7DUMJt.jpg",
+      "found": true
+    },
+    "antz": {
+      "id": 8916,
+      "title": "FormiguinhaZ",
+      "original_title": "Antz",
+      "year": "1998",
+      "poster_path": "/edagYz47uS6qUNsaZtuRO4odILA.jpg",
+      "found": true
+    },
+    "arachnophobia": {
+      "id": 6488,
+      "title": "Aracnofobia",
+      "original_title": "Arachnophobia",
+      "year": "1990",
+      "poster_path": "/7ZjEvK9gD51ghxqkTJrTX6ZIAF0.jpg",
+      "found": true
+    },
+    "apocalypto": {
+      "id": 1579,
+      "title": "Apocalypto",
+      "original_title": "Apocalypto",
+      "year": "2006",
+      "poster_path": "/zkt0AvCCbx3rOUkqqYrCZH4jeQo.jpg",
+      "found": true
+    },
+    "anora": {
+      "id": 1064213,
+      "title": "Anora",
+      "original_title": "Anora",
+      "year": "2024",
+      "poster_path": "/v8Pq2MwPXWDCg1MF3UxNlBCkgDA.jpg",
+      "found": true
+    },
+    "analyze that": {
+      "id": 9932,
+      "title": "A Máfia Volta ao Divã",
+      "original_title": "Analyze That",
+      "year": "2002",
+      "poster_path": "/8VhmarFxBRhYXNjqMAIcfJkzSpy.jpg",
+      "found": true
+    },
+    "american made": {
+      "id": 337170,
+      "title": "Feito na América",
+      "original_title": "American Made",
+      "year": "2017",
+      "poster_path": "/8xova028IF34Ryv89iLA6qZKxIa.jpg",
+      "found": true
+    },
+    "angels demons the da vinci code double feature blu ray box set": {
+      "title": "Angels & Demons / The Da Vinci Code: Double Feature Blu-ray Box Set",
+      "original_title": "Angels & Demons / The Da Vinci Code: Double Feature Blu-ray Box Set",
+      "poster_path": null,
+      "found": false
+    },
+    "all my life": {
+      "id": 632322,
+      "title": "Por Toda a Minha Vida",
+      "original_title": "All My Life",
+      "year": "2020",
+      "poster_path": "/t7eTgUwCggJVzEZb2Js7kLhcLLu.jpg",
+      "found": true
+    },
+    "anastasia": {
+      "id": 9444,
+      "title": "Anastasia",
+      "original_title": "Anastasia",
+      "year": "1997",
+      "poster_path": "/bppGWGA8zq1sRvTdDJnUzVW9GcH.jpg",
+      "found": true
+    },
+    "arbitrage": {
+      "id": 60599,
+      "title": "A Negociação",
+      "original_title": "Arbitrage",
+      "year": "2012",
+      "poster_path": "/tHc4GojcxQ1GOPPV1f6cSWHxpbU.jpg",
+      "found": true
+    },
+    "andrei rublev": {
+      "id": 895,
+      "title": "Andrei Rublev",
+      "original_title": "Андрей Рублёв",
+      "year": "1966",
+      "poster_path": "/utRPwzC1pA0Zm1uOymeK95JVbua.jpg",
+      "found": true
+    },
+    "alice through the looking glass": {
+      "id": 241259,
+      "title": "Alice Através do Espelho",
+      "original_title": "Alice Through the Looking Glass",
+      "year": "2016",
+      "poster_path": "/xHANJfW7hk2weM532IpUthgAQfo.jpg",
+      "found": true
+    },
+    "alien romulus": {
+      "id": 945961,
+      "title": "Alien: Romulus",
+      "original_title": "Alien: Romulus",
+      "year": "2024",
+      "poster_path": "/jB0W9tn4w07MFn7sTfqRTBLVytF.jpg",
+      "found": true
+    },
+    "all about my mother": {
+      "id": 1281517,
+      "title": "The Making of All About My Mother",
+      "original_title": "The Making of All About My Mother",
+      "year": "2012",
+      "poster_path": "/t4NWowyagLEmeygtLPLThbWqVHP.jpg",
+      "found": true
+    },
+    "annabelle": {
+      "id": 250546,
+      "title": "Annabelle",
+      "original_title": "Annabelle",
+      "year": "2014",
+      "poster_path": "/jnvQCi7cO3f5oAceTrodDjVvQmB.jpg",
+      "found": true
+    },
+    "analyze this": {
+      "id": 9535,
+      "title": "Máfia no Divã",
+      "original_title": "Analyze This",
+      "year": "1999",
+      "poster_path": "/avZDalXvozcwYXINCm7q5MvIcDC.jpg",
+      "found": true
+    },
+    "american psycho": {
+      "id": 1359,
+      "title": "Psicopata Americano",
+      "original_title": "American Psycho",
+      "year": "2000",
+      "poster_path": "/4AiFo2MwU62mTtuZ7VH16tlZcmo.jpg",
+      "found": true
+    },
+    "another round": {
+      "id": 1156965,
+      "title": "Another Round",
+      "original_title": "Another Round",
+      "year": "2018",
+      "poster_path": "/zjKqQKSlGDscTTGwwu5OCHdeT4X.jpg",
+      "found": true
+    },
+    "apollo 13": {
+      "id": 568,
+      "title": "Apollo 13 - Do Desastre ao Triunfo",
+      "original_title": "Apollo 13",
+      "year": "1995",
+      "poster_path": "/22dmzRXNULYaIllVAiIpa2bjmEY.jpg",
+      "found": true
+    },
+    "annihilation": {
+      "id": 300668,
+      "title": "Aniquilação",
+      "original_title": "Annihilation",
+      "year": "2018",
+      "poster_path": "/nuRDoKqbly63XbNQNbsCo2JWvlM.jpg",
+      "found": true
+    },
+    "the apartment": {
+      "id": 284,
+      "title": "Se Meu Apartamento Falasse",
+      "original_title": "The Apartment",
+      "year": "1960",
+      "poster_path": "/omZs5505ceaHXhh4FL2TpmpVC94.jpg",
+      "found": true
+    },
+    "aquaman": {
+      "id": 297802,
+      "title": "Aquaman",
+      "original_title": "Aquaman",
+      "year": "2018",
+      "poster_path": "/wbo0CYG6SOFxFkoe9BiqvivLggN.jpg",
+      "found": true
+    },
+    "alien vs predator": {
+      "id": 960947,
+      "title": "Alien vs Predator",
+      "original_title": "Alien vs Predator",
+      "year": "2022",
+      "poster_path": "/7pp460bxrRLpFFOCXwsb1e94VAE.jpg",
+      "found": true
+    },
+    "aquarius": {
+      "id": 377273,
+      "title": "Aquarius",
+      "original_title": "Aquarius",
+      "year": "2016",
+      "poster_path": "/tEHOKQVW7Hw7T68uvJEUiJy13CR.jpg",
+      "found": true
+    },
+    "an american in paris": {
+      "id": 2769,
+      "title": "Sinfonia de Paris",
+      "original_title": "An American in Paris",
+      "year": "1951",
+      "poster_path": "/7YM95QXNeupbjOyYCacHWm1Dwnb.jpg",
+      "found": true
+    },
+    "antichrist": {
+      "id": 17609,
+      "title": "Anticristo",
+      "original_title": "Antichrist",
+      "year": "2009",
+      "poster_path": "/7Uqb8EtFA87zEAvYzreVc2prud6.jpg",
+      "found": true
+    },
+    "alice in wonderland": {
+      "id": 12155,
+      "title": "Alice no País das Maravilhas",
+      "original_title": "Alice in Wonderland",
+      "year": "2010",
+      "poster_path": "/rtBRW9xkP94PRuyDa9zTZahuo27.jpg",
+      "found": true
+    },
+    "animal kingdom": {
+      "id": 44629,
+      "title": "Reino Animal",
+      "original_title": "Animal Kingdom",
+      "year": "2010",
+      "poster_path": "/69ZVRhrnIeF68XX2Piu8qkc5tRZ.jpg",
+      "found": true
+    },
+    "amistad": {
+      "id": 11831,
+      "title": "Amistad",
+      "original_title": "Amistad",
+      "year": "1997",
+      "poster_path": "/tdxAiqj60WLqaVPfgBDhNGJEe9R.jpg",
+      "found": true
+    },
+    "all quiet on the western front": {
+      "id": 143,
+      "title": "Sem Novidade no Front",
+      "original_title": "All Quiet on the Western Front",
+      "year": "1930",
+      "poster_path": "/7kJgNZaRAOYM3HJIP5eTZ8PWVv4.jpg",
+      "found": true
+    },
+    "alita battle angel": {
+      "id": 399579,
+      "title": "Alita: Anjo de Combate",
+      "original_title": "Alita: Battle Angel",
+      "year": "2019",
+      "poster_path": "/xUOP8nSOcwymKeOS9L4iJbLXG74.jpg",
+      "found": true
+    },
+    "amour": {
+      "id": 86837,
+      "title": "Amor",
+      "original_title": "Amour",
+      "year": "2012",
+      "poster_path": "/obCBsX3PIqCckibGraeJRMubDYX.jpg",
+      "found": true
+    },
+    "annie": {
+      "id": 196867,
+      "title": "Annie",
+      "original_title": "Annie",
+      "year": "2014",
+      "poster_path": "/aKAM9V0izx4VhsdyAdBvAB26UCZ.jpg",
+      "found": true
+    },
+    "argo": {
+      "id": 68734,
+      "title": "Argo",
+      "original_title": "Argo",
+      "year": "2012",
+      "poster_path": "/dZqmn3vr80UeSSj4QbVEUI8D7yb.jpg",
+      "found": true
+    },
+    "arizona": {
+      "id": 490004,
+      "title": "Arizona",
+      "original_title": "Arizona",
+      "year": "2018",
+      "poster_path": "/AcqXQms8AzkrTL22FbT9VKcjt7.jpg",
+      "found": true
+    },
+    "are we done yet": {
+      "id": 10172,
+      "title": "Uma Casa de Pernas Pro Ar",
+      "original_title": "Are We Done Yet?",
+      "year": "2007",
+      "poster_path": "/54J4z94rP8Ot6SipkSELoGpknWT.jpg",
+      "found": true
+    },
+    "argento essencial": {
+      "title": "Argento Essencial",
+      "original_title": "Argento Essencial",
+      "poster_path": null,
+      "found": false
+    },
+    "armageddon": {
+      "id": 95,
+      "title": "Armageddon",
+      "original_title": "Armageddon",
+      "year": "1998",
+      "poster_path": "/uSS6G9K14Qe6Ywh4IMkgjQBM3a3.jpg",
+      "found": true
+    },
+    "arthur christmas": {
+      "id": 51052,
+      "title": "Operação Presente",
+      "original_title": "Arthur Christmas",
+      "year": "2011",
+      "poster_path": "/8eOg1Yrb3ASxWqw1xj4zBP9s1rq.jpg",
+      "found": true
+    },
+    "the artist": {
+      "id": 74643,
+      "title": "O Artista",
+      "original_title": "The Artist",
+      "year": "2011",
+      "poster_path": "/sVBZ45hWFuzZtQc57TUf323R4VF.jpg",
+      "found": true
+    },
+    "arrival": {
+      "id": 329865,
+      "title": "A Chegada",
+      "original_title": "Arrival",
+      "year": "2016",
+      "poster_path": "/3rDwbFpn6z5HJUgDjpfhEePx8VI.jpg",
+      "found": true
+    },
+    "the art of getting by": {
+      "id": 64678,
+      "title": "A Arte da Conquista",
+      "original_title": "The Art of Getting By",
+      "year": "2011",
+      "poster_path": "/dtdmqnx3WbCojyUBitVUqhF7iuP.jpg",
+      "found": true
+    },
+    "as memorias de marnie": {
+      "id": 242828,
+      "title": "As Memórias de Marnie",
+      "original_title": "思い出のマーニー",
+      "year": "2014",
+      "poster_path": "/q8dKK0OdBR91gEJWRdo9osvxvM6.jpg",
+      "found": true
+    },
+    "as aventuras de tadeo 3d": {
+      "id": 121734,
+      "title": "As Aventuras de Tadeo",
+      "original_title": "Las aventuras de Tadeo Jones",
+      "year": "2012",
+      "poster_path": "/aDzLeKUiCqsZewE6HXndTxr5WgL.jpg",
+      "found": true
+    },
+    "the art of the steal": {
+      "id": 209247,
+      "title": "Roubar É uma Arte",
+      "original_title": "The Art of the Steal",
+      "year": "2013",
+      "poster_path": "/xIVZcSDhCxiF1IEubaOeD8jW7kq.jpg",
+      "found": true
+    },
+    "assalto ao banco central": {
+      "id": 72560,
+      "title": "Assalto ao Banco Central",
+      "original_title": "Assalto ao Banco Central",
+      "year": "2011",
+      "poster_path": "/sbUymWDX82csyNaTj3AmKGKqzrG.jpg",
+      "found": true
+    },
+    "as good as it gets": {
+      "id": 2898,
+      "title": "Melhor é Impossível",
+      "original_title": "As Good as It Gets",
+      "year": "1997",
+      "poster_path": "/yth2a1cCkccfzf8cXRhdcUJuApu.jpg",
+      "found": true
+    },
+    "assalto a 13 dp": {
+      "id": 8978,
+      "title": "Assalto à 13ª DP",
+      "original_title": "Assault on Precinct 13",
+      "year": "2005",
+      "poster_path": "/iF2MBQstFetV31uWqqFh3LnF4Bl.jpg",
+      "found": true
+    },
+    "assassin s creed": {
+      "id": 121856,
+      "title": "Assassin's Creed",
+      "original_title": "Assassin's Creed",
+      "year": "2016",
+      "poster_path": "/kDXewoEcvbn0pUvJ8W3vfkuWgHw.jpg",
+      "found": true
+    },
+    "the assassination of jesse james by the coward robert ford": {
+      "id": 4512,
+      "title": "O Assassinato de Jesse James Pelo Covarde Robert Ford",
+      "original_title": "The Assassination of Jesse James by the Coward Robert Ford",
+      "year": "2007",
+      "poster_path": "/9vpIhmdk0jq6POxz7Fm06gBP3YZ.jpg",
+      "found": true
+    },
+    "ate o ultimo homem": {
+      "id": 324786,
+      "title": "Até o Último Homem",
+      "original_title": "Hacksaw Ridge",
+      "year": "2016",
+      "poster_path": "/mPnU3yKuZpmLjkVXGplhkpX31LY.jpg",
+      "found": true
+    },
+    "australia": {
+      "id": 6972,
+      "title": "Austrália",
+      "original_title": "Australia",
+      "year": "2008",
+      "poster_path": "/xMik0kbNEf9a5V7CYAEboxCjeMQ.jpg",
+      "found": true
+    },
+    "august osage county": {
+      "id": 152737,
+      "title": "Álbum de Família",
+      "original_title": "August: Osage County",
+      "year": "2013",
+      "poster_path": "/ibWW2YJpRJzUrndO3Qdt8CLzodj.jpg",
+      "found": true
+    },
+    "the babadook": {
+      "id": 242224,
+      "title": "O Babadook",
+      "original_title": "The Babadook",
+      "year": "2014",
+      "poster_path": "/3dnkHdiyvdUK3oHkxTnjjnNXaq.jpg",
+      "found": true
+    },
+    "o ataque dos vermes malditos": {
+      "id": 9362,
+      "title": "O Ataque dos Vermes Malditos",
+      "original_title": "Tremors",
+      "year": "1990",
+      "poster_path": "/yZP86gshxviJ6Shfi3w0Tt4LWrq.jpg",
+      "found": true
+    },
+    "avatar 3d": {
+      "id": 19995,
+      "title": "Avatar",
+      "original_title": "Avatar",
+      "year": "2009",
+      "poster_path": "/lRRMQhlOLM9xgvjKKFndOmptqKR.jpg",
+      "found": true
+    },
+    "the assassin": {
+      "id": 372607,
+      "title": "The Assassin",
+      "original_title": "The Assassin",
+      "year": "1990",
+      "poster_path": "/dnZJ82cp148EZyOvlGevIembqnp.jpg",
+      "found": true
+    },
+    "au revoir les enfants": {
+      "id": 1786,
+      "title": "Adeus, Meninos",
+      "original_title": "Au revoir les enfants",
+      "year": "1987",
+      "poster_path": "/mSJkBBKNkWYjRn6nmkXlMIoNO7T.jpg",
+      "found": true
+    },
+    "the aviator": {
+      "id": 2567,
+      "title": "O Aviador",
+      "original_title": "The Aviator",
+      "year": "2004",
+      "poster_path": "/h5nnmaOarWIC4RRqf77VkiOdYt9.jpg",
+      "found": true
+    },
+    "atlantis the lost empire atlantis milo s return": {
+      "id": 10865,
+      "title": "Atlantis: O Reino Perdido",
+      "original_title": "Atlantis: The Lost Empire",
+      "year": "2001",
+      "poster_path": "/w1vzOcucm5O2SrIQZDmhb0RCioh.jpg",
+      "found": true
+    },
+    "atomic blonde": {
+      "id": 341013,
+      "title": "Atômica",
+      "original_title": "Atomic Blonde",
+      "year": "2017",
+      "poster_path": "/oNPmUi8sADtGNwSGk5qTxxUMlUy.jpg",
+      "found": true
+    },
+    "bad moms": {
+      "id": 376659,
+      "title": "Perfeita é a Mãe!",
+      "original_title": "Bad Moms",
+      "year": "2016",
+      "poster_path": "/mbLhrGT6eci3mL6uPcnRqcVGWGN.jpg",
+      "found": true
+    },
+    "back to the future trilogy": {
+      "id": 48501,
+      "title": "Back to the Future: Making the Trilogy",
+      "original_title": "Back to the Future: Making the Trilogy",
+      "year": "2002",
+      "poster_path": "/e7bvQ9p1omPfgLXMn7DNrYG6Eii.jpg",
+      "found": true
+    },
+    "avengers infinity war": {
+      "id": 299536,
+      "title": "Vingadores: Guerra Infinita",
+      "original_title": "Avengers: Infinity War",
+      "year": "2018",
+      "poster_path": "/A4kvp7vY1BDLrrQIagRCffLKj1t.jpg",
+      "found": true
+    },
+    "autopsy": {
+      "id": 16921,
+      "title": "Autópsia",
+      "original_title": "Autopsy",
+      "year": "2008",
+      "poster_path": "/3uT6SEESQiOCOw253qvO1t7W88O.jpg",
+      "found": true
+    },
+    "backtrack": {
+      "id": 332704,
+      "title": "Visões do Passado",
+      "original_title": "Backtrack",
+      "year": "2015",
+      "poster_path": "/kl1jbDAVwjE2vgI8qS5lGOh46xK.jpg",
+      "found": true
+    },
+    "the avengers": {
+      "id": 24428,
+      "title": "Os Vingadores: The Avengers",
+      "original_title": "The Avengers",
+      "year": "2012",
+      "poster_path": "/PtSapjHdDjlVcsqdEo0u7rDE6i.jpg",
+      "found": true
+    },
+    "bambi": {
+      "id": 3170,
+      "title": "Bambi",
+      "original_title": "Bambi",
+      "year": "1942",
+      "poster_path": "/dpgRyhfvS2ieJbS50z7vDrHrTXb.jpg",
+      "found": true
+    },
+    "o auto da compadecida": {
+      "id": 40096,
+      "title": "O Auto da Compadecida",
+      "original_title": "O Auto da Compadecida",
+      "year": "2000",
+      "poster_path": "/y3IhuITELtprMhUd7bccu629rba.jpg",
+      "found": true
+    },
+    "la bamba": {
+      "id": 16620,
+      "title": "La Bamba",
+      "original_title": "La Bamba",
+      "year": "1987",
+      "poster_path": "/gv63mGIHYiIp7RpauZ4A3q9WR5V.jpg",
+      "found": true
+    },
+    "babenco essencial": {
+      "title": "Babenco Essencial",
+      "original_title": "Babenco Essencial",
+      "poster_path": null,
+      "found": false
+    },
+    "beasts of the southern wild": {
+      "id": 84175,
+      "title": "Indomável Sonhadora",
+      "original_title": "Beasts of the Southern Wild",
+      "year": "2012",
+      "poster_path": "/2s3E9RQAiiHWKsOknSi6LSNCOmY.jpg",
+      "found": true
+    },
+    "a baleia": {
+      "id": 785084,
+      "title": "A Baleia",
+      "original_title": "The Whale",
+      "year": "2022",
+      "poster_path": "/ixm26x2gTJvZMMMQ0w088ySVnkA.jpg",
+      "found": true
+    },
+    "barney s version": {
+      "id": 46829,
+      "title": "A Minha Versão do Amor",
+      "original_title": "Barney's Version",
+      "year": "2010",
+      "poster_path": "/iGX5ZveRqPZcUyL5qJZvB1RTDcZ.jpg",
+      "found": true
+    },
+    "beaches": {
+      "id": 15592,
+      "title": "Amigas Para Sempre",
+      "original_title": "Beaches",
+      "year": "1988",
+      "poster_path": "/jFfWWZdwUCEqWCu0qLinMimJfza.jpg",
+      "found": true
+    },
+    "barbarella": {
+      "id": 8069,
+      "title": "Barbarella",
+      "original_title": "Barbarella",
+      "year": "1968",
+      "poster_path": "/4N10WD9eusHw2fRnp7GHD3vUitg.jpg",
+      "found": true
+    },
+    "the awakening": {
+      "id": 77949,
+      "title": "O Despertar",
+      "original_title": "The Awakening",
+      "year": "2011",
+      "poster_path": "/2YU4w0G0T34ev4NB6KNuixLycg.jpg",
+      "found": true
+    },
+    "basic instinct": {
+      "id": 402,
+      "title": "Instinto Selvagem",
+      "original_title": "Basic Instinct",
+      "year": "1992",
+      "poster_path": "/2is4I2PjBQ2CPd6w349vMxuSkji.jpg",
+      "found": true
+    },
+    "baby driver": {
+      "id": 339403,
+      "title": "Em Ritmo de Fuga",
+      "original_title": "Baby Driver",
+      "year": "2017",
+      "poster_path": "/1rYTtQ14rPB3KOgk5TjkUqiQFch.jpg",
+      "found": true
+    },
+    "avengers endgame": {
+      "id": 299534,
+      "title": "Vingadores: Ultimato",
+      "original_title": "Avengers: Endgame",
+      "year": "2019",
+      "poster_path": "/q6725aR8Zs4IwGMXzZT8aC8lh41.jpg",
+      "found": true
+    },
+    "batman v superman dawn of justice 3d": {
+      "title": "Batman v Superman: Dawn of Justice 3D",
+      "original_title": "Batman v Superman: Dawn of Justice 3D",
+      "poster_path": null,
+      "found": false
+    },
+    "bacurau": {
+      "id": 446159,
+      "title": "Bacurau",
+      "original_title": "Bacurau",
+      "year": "2019",
+      "poster_path": "/qvmLAVqNB5TbGUa9QqQvXiFC4UR.jpg",
+      "found": true
+    },
+    "becoming jane": {
+      "id": 2977,
+      "title": "Amor e Inocência",
+      "original_title": "Becoming Jane",
+      "year": "2007",
+      "poster_path": "/bSbi4QEBOl7gMtGSCfQNd2A9cfR.jpg",
+      "found": true
+    },
+    "babenco alguem tem que ouvir o coracao e dizer parou": {
+      "id": 618386,
+      "title": "Babenco - Alguém Tem que Ouvir o Coração e Dizer: Parou",
+      "original_title": "Babenco - Alguém Tem que Ouvir o Coração e Dizer: Parou",
+      "year": "2020",
+      "poster_path": "/c9icAXf6SwBgMpjTBHYxopph4Lj.jpg",
+      "found": true
+    },
+    "bad words": {
+      "id": 209403,
+      "title": "Palavrões",
+      "original_title": "Bad Words",
+      "year": "2014",
+      "poster_path": "/givijuBy7TdlIIkyeWEHRd6j65B.jpg",
+      "found": true
+    },
+    "batman begins": {
+      "id": 272,
+      "title": "Batman Begins",
+      "original_title": "Batman Begins",
+      "year": "2005",
+      "poster_path": "/7EyhcdfiLtH0xa6CZkyYuoWL2GJ.jpg",
+      "found": true
+    },
+    "barton fink": {
+      "id": 290,
+      "title": "Barton Fink: Delírios de Hollywood",
+      "original_title": "Barton Fink",
+      "year": "1991",
+      "poster_path": "/gScIc40hwbCFE2OWRxbNI547zit.jpg",
+      "found": true
+    },
+    "barbie": {
+      "id": 346698,
+      "title": "Barbie",
+      "original_title": "Barbie",
+      "year": "2023",
+      "poster_path": "/pP12F7Gutn6CpHYaIPBlDRHlMlk.jpg",
+      "found": true
+    },
+    "babe": {
+      "id": 9598,
+      "title": "Babe, o Porquinho Atrapalhado",
+      "original_title": "Babe",
+      "year": "1995",
+      "poster_path": "/1JCaSMPbvGBFZTenMy3F0XzDo1.jpg",
+      "found": true
+    },
+    "the beaver": {
+      "id": 50780,
+      "title": "Um Novo Despertar",
+      "original_title": "The Beaver",
+      "year": "2011",
+      "poster_path": "/o7WJPke2oCM57Sw7D184DXkJeEa.jpg",
+      "found": true
+    },
+    "the back up plan": {
+      "id": 34806,
+      "title": "Plano B",
+      "original_title": "The Back-Up Plan",
+      "year": "2010",
+      "poster_path": "/5oYVyLDfdIVoXhDHgo6WBwU9KMw.jpg",
+      "found": true
+    },
+    "babylon": {
+      "id": 615777,
+      "title": "Babilônia",
+      "original_title": "Babylon",
+      "year": "2022",
+      "poster_path": "/qZUmMxJbGmkIYwnS7qRfSOREmvC.jpg",
+      "found": true
+    },
+    "before i fall": {
+      "id": 397837,
+      "title": "Antes Que Eu Vá",
+      "original_title": "Before I Fall",
+      "year": "2017",
+      "poster_path": "/yv2SEabyL9BVVJsmXM52s9kTHLD.jpg",
+      "found": true
+    },
+    "bad teacher": {
+      "id": 52449,
+      "title": "Professora Sem Classe",
+      "original_title": "Bad Teacher",
+      "year": "2011",
+      "poster_path": "/2lwjgWQhLNHuJQ3wgHhYV7luSoa.jpg",
+      "found": true
+    },
+    "arthur newman": {
+      "id": 127374,
+      "title": "Meus Dias Incríveis",
+      "original_title": "Arthur Newman",
+      "year": "2012",
+      "poster_path": "/ns4gt4qD5JA3QioVlKzWSEM56Dj.jpg",
+      "found": true
+    },
+    "before midnight": {
+      "id": 132344,
+      "title": "Antes da Meia-Noite",
+      "original_title": "Before Midnight",
+      "year": "2013",
+      "poster_path": "/mo5hzbw0xofhFsBpnDWlnniCbFl.jpg",
+      "found": true
+    },
+    "bad lieutenant port of call new orleans": {
+      "id": 11699,
+      "title": "Vício Frenético",
+      "original_title": "The Bad Lieutenant - Port of Call: New Orleans",
+      "year": "2009",
+      "poster_path": "/9AcjcR5qBVWPnVgtR5fCDU3HVhv.jpg",
+      "found": true
+    },
+    "a beautiful day in the neighborhood": {
+      "id": 501907,
+      "title": "Um Lindo Dia na Vizinhança",
+      "original_title": "A Beautiful Day in the Neighborhood",
+      "year": "2019",
+      "poster_path": "/qenbW0aWvW8bxNb0XVDPeIUwFVu.jpg",
+      "found": true
+    },
+    "the basketball diaries": {
+      "id": 10474,
+      "title": "Diário de um Adolescente",
+      "original_title": "The Basketball Diaries",
+      "year": "1995",
+      "poster_path": "/gGrawWlxZrGQaXrubY3TQoItTxk.jpg",
+      "found": true
+    },
+    "battles without honor and humanity": {
+      "id": 52874,
+      "title": "Guerra Por Procuração",
+      "original_title": "仁義なき戦い 代理戦争",
+      "year": "1973",
+      "poster_path": "/qTrCZZNB06cRUOYNKggw4KxrC4r.jpg",
+      "found": true
+    },
+    "before i go to sleep": {
+      "id": 204922,
+      "title": "Antes de Dormir",
+      "original_title": "Before I Go to Sleep",
+      "year": "2014",
+      "poster_path": "/mWO3R4i6DJa0Qb0dX3LBRCUzSd2.jpg",
+      "found": true
+    },
+    "beautiful boy": {
+      "id": 451915,
+      "title": "Querido Menino",
+      "original_title": "Beautiful Boy",
+      "year": "2018",
+      "poster_path": "/ut5sNIXsNb9tHnVJ090V13im4A8.jpg",
+      "found": true
+    },
+    "beauty and the beast": {
+      "id": 10020,
+      "title": "A Bela e a Fera",
+      "original_title": "Beauty and the Beast",
+      "year": "1991",
+      "poster_path": "/is4c02QuP70BCVLp27SSlDeByoe.jpg",
+      "found": true
+    },
+    "battle los angeles": {
+      "id": 44943,
+      "title": "Invasão do Mundo: Batalha de Los Angeles",
+      "original_title": "Battle: Los Angeles",
+      "year": "2011",
+      "poster_path": "/lHEBl738DXaFGeyq7lRsSqTdNaU.jpg",
+      "found": true
+    },
+    "a batalha dos 3 reinos parte 1 parte 2": {
+      "id": 12289,
+      "title": "A Batalha dos 3 Reinos",
+      "original_title": "赤壁",
+      "year": "2008",
+      "poster_path": "/nx3PwYewzOBScymcjcF7EIysWxT.jpg",
+      "found": true
+    },
+    "batman v superman dawn of justice": {
+      "id": 209112,
+      "title": "Batman vs Superman: A Origem da Justiça",
+      "original_title": "Batman v Superman: Dawn of Justice",
+      "year": "2016",
+      "poster_path": "/vh6pjeGH0GQupLepPCZn5PylcRg.jpg",
+      "found": true
+    },
+    "the beach": {
+      "id": 1907,
+      "title": "A Praia",
+      "original_title": "The Beach",
+      "year": "2000",
+      "poster_path": "/bupcZwEEEsHgUJ4bzQbscOiSQdf.jpg",
+      "found": true
+    },
+    "beautiful creatures": {
+      "id": 109491,
+      "title": "Dezesseis Luas",
+      "original_title": "Beautiful Creatures",
+      "year": "2013",
+      "poster_path": "/8BcxlJFLBk9DpDpcKYFExc4iubS.jpg",
+      "found": true
+    },
+    "batman 4 films collection": {
+      "title": "Batman - 4 films collection",
+      "original_title": "Batman - 4 films collection",
+      "poster_path": null,
+      "found": false
+    },
+    "battle in seattle": {
+      "id": 13177,
+      "title": "A Batalha de Seattle",
+      "original_title": "Battle in Seattle",
+      "year": "2007",
+      "poster_path": "/p64oKvnAZBghDXDxGZiq1B0rXJa.jpg",
+      "found": true
+    },
+    "the baytown outlaws": {
+      "id": 81446,
+      "title": "Os Fora da Lei",
+      "original_title": "The Baytown Outlaws",
+      "year": "2012",
+      "poster_path": "/sCjLpFUP21rPZY2hjbTwCHDDvPb.jpg",
+      "found": true
+    },
+    "beautiful lies": {
+      "id": 580501,
+      "title": "Beautiful Lies",
+      "original_title": "Beautiful Lies",
+      "year": "1992",
+      "poster_path": "/vq9BHiiPtxL4Ivnay0QaYAbhSyf.jpg",
+      "found": true
+    },
+    "bedtime stories": {
+      "id": 10202,
+      "title": "Um Faz de Conta Que Acontece",
+      "original_title": "Bedtime Stories",
+      "year": "2008",
+      "poster_path": "/7FSdMPfs8GEFTcW0HVymB7jmBFN.jpg",
+      "found": true
+    },
+    "beetlejuice": {
+      "id": 4011,
+      "title": "Os Fantasmas se Divertem",
+      "original_title": "Beetlejuice",
+      "year": "1988",
+      "poster_path": "/mLSJNejuGDegsMDiWWwIP7VDiyz.jpg",
+      "found": true
+    },
+    "atm": {
+      "id": 89691,
+      "title": "Armadilha",
+      "original_title": "ATM",
+      "year": "2012",
+      "poster_path": "/tkHuDKu0ZWy9aTvJ9k458iGzttv.jpg",
+      "found": true
+    },
+    "a beautiful mind": {
+      "id": 453,
+      "title": "Uma Mente Brilhante",
+      "original_title": "A Beautiful Mind",
+      "year": "2001",
+      "poster_path": "/8K5W9QnNT7r1V9GuJ5z5KlrROkd.jpg",
+      "found": true
+    },
+    "bicycling with moliere": {
+      "id": 156236,
+      "title": "Pedalando com Molière",
+      "original_title": "Alceste à bicyclette",
+      "year": "2013",
+      "poster_path": "/avVJZDo4tI8xoUrxKVS6Dk4WTs8.jpg",
+      "found": true
+    },
+    "john wick chapter 2": {
+      "id": 324552,
+      "title": "John Wick: Um Novo Dia para Matar",
+      "original_title": "John Wick: Chapter 2",
+      "year": "2017",
+      "poster_path": "/kRAHy9CQnNT16vTvtJtu9pRgjEG.jpg",
+      "found": true
+    },
+    "the girl with the dragon tattoo": {
+      "id": 65754,
+      "title": "Millennium: Os Homens Que Não Amavam as Mulheres",
+      "original_title": "The Girl with the Dragon Tattoo",
+      "year": "2011",
+      "poster_path": "/iwaFFPTJFD5cH8DvKlsjy8Thtg3.jpg",
+      "found": true
+    },
+    "knowing": {
+      "id": 13811,
+      "title": "Presságio",
+      "original_title": "Knowing",
+      "year": "2009",
+      "poster_path": "/o6fInJPsu3dqvxURNXNZGDNtEf4.jpg",
+      "found": true
+    },
+    "cloudy with a chance of meatballs": {
+      "id": 22794,
+      "title": "Tá Chovendo Hambúrguer",
+      "original_title": "Cloudy with a Chance of Meatballs",
+      "year": "2009",
+      "poster_path": "/czEUatnzoLXjCDZjTKHyjcKBTFy.jpg",
+      "found": true
+    },
+    "charlie wilson s war": {
+      "id": 6538,
+      "title": "Jogos do Poder",
+      "original_title": "Charlie Wilson's War",
+      "year": "2007",
+      "poster_path": "/rgqjxbVNaJAo4dNNOiLNhrkxoTq.jpg",
+      "found": true
+    },
+    "cloudy with a chance of meatballs 2 3d": {
+      "id": 109451,
+      "title": "Tá Chovendo Hambúrguer 2",
+      "original_title": "Cloudy with a Chance of Meatballs 2",
+      "year": "2013",
+      "poster_path": "/jyIWUZCtt3pRxi727NxFjhcdzNd.jpg",
+      "found": true
+    },
+    "the wicker man": {
+      "id": 16307,
+      "title": "O Homem de Palha",
+      "original_title": "The Wicker Man",
+      "year": "1973",
+      "poster_path": "/2eDub2VaMdy8mntxwGTE63g388q.jpg",
+      "found": true
+    },
+    "from paris with love": {
+      "id": 26389,
+      "title": "Dupla Implacável",
+      "original_title": "From Paris with Love",
+      "year": "2010",
+      "poster_path": "/qpiASu5ZX5troHTXlhQGtOJ6lxb.jpg",
+      "found": true
+    },
+    "gone with the wind": {
+      "id": 770,
+      "title": "...E o Vento Levou",
+      "original_title": "Gone with the Wind",
+      "year": "1939",
+      "poster_path": "/jYNxBGPznKSJjNqp1N713oTli0m.jpg",
+      "found": true
+    },
+    "death wish": {
+      "id": 395990,
+      "title": "Desejo de Matar",
+      "original_title": "Death Wish",
+      "year": "2018",
+      "poster_path": "/yo2FRPhsifn044quPVyMtYlnoyZ.jpg",
+      "found": true
+    },
+    "practical magic": {
+      "id": 6435,
+      "title": "Da Magia à Sedução",
+      "original_title": "Practical Magic",
+      "year": "1998",
+      "poster_path": "/A29U11bac29mGpbJc9wW3nLYpsW.jpg",
+      "found": true
+    },
+    "crimson peak the witch the visit unfriended maggie": {
+      "title": "Crimson Peak / The Witch / The Visit / Unfriended / Maggie",
+      "original_title": "Crimson Peak / The Witch / The Visit / Unfriended / Maggie",
+      "poster_path": null,
+      "found": false
+    },
+    "wild things": {
+      "id": 617,
+      "title": "Garotas Selvagens",
+      "original_title": "Wild Things",
+      "year": "1998",
+      "poster_path": "/glsqrIrX3NiUPiLAH1LH3K4HNIQ.jpg",
+      "found": true
+    },
+    "good will hunting": {
+      "id": 489,
+      "title": "Gênio Indomável",
+      "original_title": "Good Will Hunting",
+      "year": "1997",
+      "poster_path": "/dTe3EpJGnfUeR5swLbWv61iRyFc.jpg",
+      "found": true
+    },
+    "the call of the wild": {
+      "id": 481848,
+      "title": "O Chamado da Floresta",
+      "original_title": "The Call of the Wild",
+      "year": "2020",
+      "poster_path": "/1SIlV2p8355FAuKTGje9ZgtXujN.jpg",
+      "found": true
+    },
+    "john wick chapter 3 parabellum": {
+      "id": 458156,
+      "title": "John Wick 3: Parabellum",
+      "original_title": "John Wick: Chapter 3 - Parabellum",
+      "year": "2019",
+      "poster_path": "/bE6XutmB6tcvzTHBx4JGJLlzouM.jpg",
+      "found": true
+    },
+    "little shop of horrors": {
+      "id": 10776,
+      "title": "A Pequena Loja dos Horrores",
+      "original_title": "Little Shop of Horrors",
+      "year": "1986",
+      "poster_path": "/yYBBEK2WzkLtwGyZlvMAmy8vokG.jpg",
+      "found": true
+    },
+    "mother s day": {
+      "id": 353069,
+      "title": "O Maior Amor do Mundo",
+      "original_title": "Mother's Day",
+      "year": "2016",
+      "poster_path": "/6tlIPSj1S74DlFkjhXK5yaXx1jp.jpg",
+      "found": true
+    },
+    "final fantasy the spirits within": {
+      "id": 2114,
+      "title": "Final Fantasy",
+      "original_title": "Final Fantasy: The Spirits Within",
+      "year": "2001",
+      "poster_path": "/fRSiohwE9ZLWdiR7l1eUeuwwzSB.jpg",
+      "found": true
+    },
+    "the huntsman winter s war": {
+      "id": 290595,
+      "title": "O Caçador e a Rainha do Gelo",
+      "original_title": "The Huntsman: Winter's War",
+      "year": "2016",
+      "poster_path": "/zIkesM1c2MxRuGitGiGZ9pmis7g.jpg",
+      "found": true
+    },
+    "just go with it": {
+      "id": 50546,
+      "title": "Esposa de Mentirinha",
+      "original_title": "Just Go with It",
+      "year": "2011",
+      "poster_path": "/glC4pDnSieQ9NGU501rfVIqUCTB.jpg",
+      "found": true
+    },
+    "wild tales": {
+      "id": 435044,
+      "title": "Wild Tales From The Village",
+      "original_title": "Wild Tales From The Village",
+      "year": "2016",
+      "poster_path": "/qqeAwr24xllayxmS8Er7LTnFkfZ.jpg",
+      "found": true
+    },
+    "the childhood of a leader": {
+      "id": 330982,
+      "title": "A Infância de um Líder",
+      "original_title": "The Childhood of a Leader",
+      "year": "2016",
+      "poster_path": "/3USQN8KHUy605en0gHDWUNM0CFS.jpg",
+      "found": true
+    },
+    "into the wild": {
+      "id": 5915,
+      "title": "Na Natureza Selvagem",
+      "original_title": "Into the Wild",
+      "year": "2007",
+      "poster_path": "/lik7qbo2k5uslDFssFFMG88oTWW.jpg",
+      "found": true
+    },
+    "corpse bride": {
+      "id": 3933,
+      "title": "A Noiva Cadáver",
+      "original_title": "Corpse Bride",
+      "year": "2005",
+      "poster_path": "/nT7W8LfhzVybfFsnQJ4qQfqn5KX.jpg",
+      "found": true
+    },
+    "friends with kids": {
+      "id": 80038,
+      "title": "Solteiros com Filhos",
+      "original_title": "Friends with Kids",
+      "year": "2012",
+      "poster_path": "/zLeLyZUGjJ0Ks9MH93pWystIyPt.jpg",
+      "found": true
+    },
+    "haywire": {
+      "id": 70435,
+      "title": "A Toda Prova",
+      "original_title": "Haywire",
+      "year": "2011",
+      "poster_path": "/ulAzzHrPyqEn5pxZuOtoBM5xGQq.jpg",
+      "found": true
+    },
+    "hansel gretel witch hunters": {
+      "id": 60304,
+      "title": "João e Maria: Caçadores de Bruxas",
+      "original_title": "Hansel & Gretel: Witch Hunters",
+      "year": "2013",
+      "poster_path": "/tzMRMQRw6Ue9Oq6N9XtdvLA9nCv.jpg",
+      "found": true
+    },
+    "interview with the vampire": {
+      "id": 628,
+      "title": "Entrevista com o Vampiro",
+      "original_title": "Interview with the Vampire",
+      "year": "1994",
+      "poster_path": "/oKqRTSEeOaO6x4pqc5y36qnnHsq.jpg",
+      "found": true
+    },
+    "twilight": {
+      "id": 8966,
+      "title": "Crepúsculo",
+      "original_title": "Twilight",
+      "year": "2008",
+      "poster_path": "/o4ki1gYHkP6IWNdwjHvI9vzfpuC.jpg",
+      "found": true
+    },
+    "the twilight saga new moon": {
+      "id": 18239,
+      "title": "A Saga Crepúsculo: Lua Nova",
+      "original_title": "The Twilight Saga: New Moon",
+      "year": "2009",
+      "poster_path": "/z39dbVwa1iIihdUDHGiRy4tc2Ov.jpg",
+      "found": true
+    },
+    "the man with no name trilogy": {
+      "title": "The Man with No Name Trilogy",
+      "original_title": "The Man with No Name Trilogy",
+      "poster_path": null,
+      "found": false
+    },
+    "wild": {
+      "id": 228970,
+      "title": "Livre",
+      "original_title": "Wild",
+      "year": "2014",
+      "poster_path": "/l0b26MyxquriVDIcfNgo84Gg1v4.jpg",
+      "found": true
+    },
+    "where the wild things are": {
+      "id": 100684,
+      "title": "Where the Wild Things Are",
+      "original_title": "Where the Wild Things Are",
+      "year": "1975",
+      "poster_path": "/wc30FG9WPMosBAD9Ger15bpur5V.jpg",
+      "found": true
+    },
+    "wild at heart": {
+      "id": 483,
+      "title": "Coração Selvagem",
+      "original_title": "Wild at Heart",
+      "year": "1990",
+      "poster_path": "/cxgtKsh86jhRWuL2T5C1juzp9lD.jpg",
+      "found": true
+    },
+    "there will be blood": {
+      "id": 7345,
+      "title": "Sangue Negro",
+      "original_title": "There Will Be Blood",
+      "year": "2007",
+      "poster_path": "/cOEbxHAm8CfbpAE9fKv9vTZaWeL.jpg",
+      "found": true
+    },
+    "the switch": {
+      "id": 41210,
+      "title": "Coincidências do Amor",
+      "original_title": "The Switch",
+      "year": "2010",
+      "poster_path": "/iUzbTm3I1DmtweaXFIP8HsS55WP.jpg",
+      "found": true
+    },
+    "my week with marilyn": {
+      "id": 75900,
+      "title": "Sete Dias com Marilyn",
+      "original_title": "My Week with Marilyn",
+      "year": "2011",
+      "poster_path": "/4gOapWIYoOoOHQ8ojPEgQ9wPuxh.jpg",
+      "found": true
+    },
+    "running with scissors": {
+      "id": 7510,
+      "title": "Correndo com Tesouras",
+      "original_title": "Running with Scissors",
+      "year": "2006",
+      "poster_path": "/aWxMzraunGO00GaqOwxJr5qfB2j.jpg",
+      "found": true
+    },
+    "the twilight saga eclipse": {
+      "id": 24021,
+      "title": "A Saga Crepúsculo: Eclipse",
+      "original_title": "The Twilight Saga: Eclipse",
+      "year": "2010",
+      "poster_path": "/a8qPjwfKA1MwjEoVPhTf1ptVzdE.jpg",
+      "found": true
+    },
+    "swing vote": {
+      "id": 10187,
+      "title": "Promessas de Um Cara de Pau",
+      "original_title": "Swing Vote",
+      "year": "2008",
+      "poster_path": "/u1folO9nlL3TMijkuZMBXj8ltIN.jpg",
+      "found": true
+    },
+    "nausicaa of the valley of the wind": {
+      "id": 1851792,
+      "title": "KABUKI 「KAZE NO TANI NO NAUSICAÄ- Nausicaä of the Valley of the Wind」Part 1 and Part 2",
+      "original_title": "KABUKI 「KAZE NO TANI NO NAUSICAÄ- Nausicaä of the Valley of the Wind」Part 1 and Part 2",
+      "year": "",
+      "poster_path": "/iIlGpqSJgv6EcP3CIhmwoOVAfTk.jpg",
+      "found": true
+    },
+    "national lampoon s van wilder": {
+      "id": 11452,
+      "title": "O Dono da Festa",
+      "original_title": "National Lampoon's Van Wilder",
+      "year": "2002",
+      "poster_path": "/4rqZ0O4Rc6ckFYqx8ECD0LfchJj.jpg",
+      "found": true
+    },
+    "the time and the wind": {
+      "id": 223381,
+      "title": "O Tempo e o Vento",
+      "original_title": "O Tempo e o Vento",
+      "year": "2013",
+      "poster_path": "/84UsKgym9Lrnp5bGgIa318L6LAu.jpg",
+      "found": true
+    },
+    "a room with a view": {
+      "id": 11257,
+      "title": "Uma Janela Para O Amor",
+      "original_title": "A Room with a View",
+      "year": "1986",
+      "poster_path": "/mB0GfsOr8e8PN0TKsmGHqHFOqZe.jpg",
+      "found": true
+    },
+    "twin peaks the entire mystery": {
+      "title": "Twin Peaks: The Entire Mystery",
+      "original_title": "Twin Peaks: The Entire Mystery",
+      "poster_path": null,
+      "found": false
+    },
+    "love with the proper stranger": {
+      "id": 39495,
+      "title": "O Preço de um Prazer",
+      "original_title": "Love with the Proper Stranger",
+      "year": "1963",
+      "poster_path": "/ciEBfq1iNT2sFf4tmozaRQ97At.jpg",
+      "found": true
+    },
+    "wicked 4k": {
+      "title": "Wicked 4K",
+      "original_title": "Wicked 4K",
+      "poster_path": null,
+      "found": false
+    },
+    "the wife": {
+      "id": 340613,
+      "title": "A Esposa",
+      "original_title": "The Wife",
+      "year": "2017",
+      "poster_path": "/6cGJlTPOICAi4KfMmAVe6r7Oh1s.jpg",
+      "found": true
+    },
+    "to rome with love": {
+      "id": 81836,
+      "title": "Para Roma com Amor",
+      "original_title": "To Rome with Love",
+      "year": "2012",
+      "poster_path": "/rWvCbtUZZw0wCNDGItqrkxqYQ7B.jpg",
+      "found": true
+    },
+    "the spiderwick chronicles": {
+      "id": 8204,
+      "title": "As Crônicas de Spiderwick",
+      "original_title": "The Spiderwick Chronicles",
+      "year": "2008",
+      "poster_path": "/7YABWxerZXH705J34qaUbvJLXVz.jpg",
+      "found": true
+    },
+    "the wizard of oz": {
+      "id": 630,
+      "title": "O Mágico de Oz",
+      "original_title": "The Wizard of Oz",
+      "year": "1939",
+      "poster_path": "/skT3EcFUSWSCpe7XUKTQR8ZTp57.jpg",
+      "found": true
+    },
+    "the twilight saga breaking dawn part 2": {
+      "id": 50620,
+      "title": "A Saga Crepúsculo: Amanhecer - Parte 2",
+      "original_title": "The Twilight Saga: Breaking Dawn - Part 2",
+      "year": "2012",
+      "poster_path": "/1clnx7FymVEo1NC3Yikf1GrEfq7.jpg",
+      "found": true
+    },
+    "winter s tale": {
+      "id": 137321,
+      "title": "Um Conto do Destino",
+      "original_title": "Winter's Tale",
+      "year": "2014",
+      "poster_path": "/r85hPj0GHfWbtYTo6Bn1cXye4Rp.jpg",
+      "found": true
+    },
+    "the wind rises": {
+      "id": 149870,
+      "title": "Vidas ao Vento",
+      "original_title": "風立ちぬ",
+      "year": "2013",
+      "poster_path": "/uohDiUTPsGGkX4Sb9ZcVGwafEyH.jpg",
+      "found": true
+    },
+    "dances with wolves": {
+      "id": 581,
+      "title": "Dança com Lobos",
+      "original_title": "Dances with Wolves",
+      "year": "1990",
+      "poster_path": "/uWsXlrzsHKCwI2fPrrpW0QFwjMZ.jpg",
+      "found": true
+    },
+    "wings of desire": {
+      "id": 436050,
+      "title": "Wings of Desire: The Angels Among Us",
+      "original_title": "Wings of Desire: The Angels Among Us",
+      "year": "2003",
+      "poster_path": "/1rtftILuYomSueOl5Z6fRM3IbOx.jpg",
+      "found": true
+    },
+    "wicked for good 4k": {
+      "title": "Wicked: For Good 4K",
+      "original_title": "Wicked: For Good 4K",
+      "poster_path": null,
+      "found": false
+    },
+    "wings": {
+      "id": 28966,
+      "title": "Asas",
+      "original_title": "Wings",
+      "year": "1927",
+      "poster_path": "/ph9XddobrOuQIEERe9ObssI5P7u.jpg",
+      "found": true
+    },
+    "witness": {
+      "id": 9281,
+      "title": "A Testemunha",
+      "original_title": "Witness",
+      "year": "1985",
+      "poster_path": "/ejAHSqPdLoPUQWC2VNarhRbcf46.jpg",
+      "found": true
+    },
+    "the twilight saga breaking dawn part 1": {
+      "id": 50619,
+      "title": "A Saga Crepúsculo: Amanhecer - Parte 1",
+      "original_title": "The Twilight Saga: Breaking Dawn - Part 1",
+      "year": "2011",
+      "poster_path": "/a6PexAo0jJRLlPNBfdiXXr0HYyz.jpg",
+      "found": true
+    },
+    "sleeping with the enemy": {
+      "id": 7442,
+      "title": "Dormindo com o Inimigo",
+      "original_title": "Sleeping with the Enemy",
+      "year": "1991",
+      "poster_path": "/MDHMzwa1xkTZDhed68kviLIIj2.jpg",
+      "found": true
+    },
+    "the witch": {
+      "id": 310131,
+      "title": "A Bruxa",
+      "original_title": "The Witch",
+      "year": "2016",
+      "poster_path": "/opuDnG7MX2eKb4s0r1a1GVJmUXE.jpg",
+      "found": true
+    },
+    "twister": {
+      "id": 664,
+      "title": "Twister",
+      "original_title": "Twister",
+      "year": "1996",
+      "poster_path": "/bZ75Dkhw3yl9YpazlQfI2NyTjR5.jpg",
+      "found": true
+    },
+    "the witches of eastwick": {
+      "id": 6069,
+      "title": "As Bruxas de Eastwick",
+      "original_title": "The Witches of Eastwick",
+      "year": "1987",
+      "poster_path": "/yw9SbqqrM5vnPohWgDuvDdeXcJz.jpg",
+      "found": true
+    },
+    "the witches": {
+      "id": 10166,
+      "title": "Convenção das Bruxas",
+      "original_title": "The Witches",
+      "year": "1990",
+      "poster_path": "/tqOZFKgFtTMhm61skWYGLeMYFfp.jpg",
+      "found": true
+    },
+    "weekend": {
+      "id": 79120,
+      "title": "Fim de Semana",
+      "original_title": "Weekend",
+      "year": "2011",
+      "poster_path": "/fuPoTfnlWQk2uqUe4d9X5oucjJN.jpg",
+      "found": true
+    },
+    "the wild": {
+      "id": 9904,
+      "title": "Selvagem",
+      "original_title": "The Wild",
+      "year": "2006",
+      "poster_path": "/4wGRFTR5zOzAnEt0MGnR81JeTSY.jpg",
+      "found": true
+    },
+    "you will meet a tall dark stranger": {
+      "id": 38031,
+      "title": "Você vai Conhecer o Homem dos seus Sonhos",
+      "original_title": "You Will Meet a Tall Dark Stranger",
+      "year": "2010",
+      "poster_path": "/je0PoFSh6ix88sTN8NYyT9z7GiR.jpg",
+      "found": true
+    },
+    "winter s bone": {
+      "id": 39013,
+      "title": "Inverno da Alma",
+      "original_title": "Winter's Bone",
+      "year": "2010",
+      "poster_path": "/5AnziWVN0OVwXyZbizQ7mEcOTeV.jpg",
+      "found": true
+    },
+    "you don t mess with the zohan": {
+      "id": 10661,
+      "title": "Zohan: Um Agente Bom de Corte",
+      "original_title": "You Don't Mess with the Zohan",
+      "year": "2008",
+      "poster_path": "/mT81xdLGdexnLfPqiNjjZ2BR82u.jpg",
+      "found": true
+    },
+    "the postman always rings twice": {
+      "id": 11027,
+      "title": "O Destino Bate à Sua Porta",
+      "original_title": "The Postman Always Rings Twice",
+      "year": "1981",
+      "poster_path": "/k52pPgVOHPwjIyMdvNZZi3Z7zFR.jpg",
+      "found": true
+    },
+    "friends with benefits": {
+      "id": 50544,
+      "title": "Amizade Colorida",
+      "original_title": "Friends with Benefits",
+      "year": "2011",
+      "poster_path": "/SMQJit9clFpQJJHFp41LYJjBMq.jpg",
+      "found": true
+    },
+    "wilder essencial edicao limitada": {
+      "title": "Wilder Essencial - Edição Limitada",
+      "original_title": "Wilder Essencial - Edição Limitada",
+      "poster_path": null,
+      "found": false
+    },
+    "john wick": {
+      "id": 245891,
+      "title": "John Wick - De Volta ao Jogo",
+      "original_title": "John Wick",
+      "year": "2014",
+      "poster_path": "/lBcQGk1ygGM2wYmpypFrPp0YohN.jpg",
+      "found": true
+    },
+    "you were never really here": {
+      "id": 398181,
+      "title": "Você Nunca Esteve Realmente Aqui",
+      "original_title": "You Were Never Really Here",
+      "year": "2017",
+      "poster_path": "/8OabfdTtAZgenyejDFD5UjVGQeE.jpg",
+      "found": true
+    },
+    "you re next": {
+      "id": 83899,
+      "title": "Você é o Próximo",
+      "original_title": "You're Next",
+      "year": "2013",
+      "poster_path": "/cAfG87R0hOTXxXN3vMpqzvr43gW.jpg",
+      "found": true
+    },
+    "youth in revolt": {
+      "id": 22327,
+      "title": "Rebelde com Causa",
+      "original_title": "Youth in Revolt",
+      "year": "2009",
+      "poster_path": "/k78Qlk0v4S0FeoOK1rcQVlffi9p.jpg",
+      "found": true
+    },
+    "a rainy day in new york": {
+      "id": 475303,
+      "title": "Um Dia de Chuva em Nova York",
+      "original_title": "A Rainy Day in New York",
+      "year": "2019",
+      "poster_path": "/qePheB15kmdODD85MVdmpztcABo.jpg",
+      "found": true
+    },
+    "star trek beyond": {
+      "id": 188927,
+      "title": "Star Trek: Sem Fronteiras",
+      "original_title": "Star Trek Beyond",
+      "year": "2016",
+      "poster_path": "/zC2lEQjA4X814UnvekmdkM5hXmk.jpg",
+      "found": true
+    },
+    "your sister s sister": {
+      "id": 84355,
+      "title": "A Irmã da Sua Irmã",
+      "original_title": "Your Sister's Sister",
+      "year": "2011",
+      "poster_path": "/yEyoOzOEUBMSofsTticDWBOOsv7.jpg",
+      "found": true
+    },
+    "the young victoria": {
+      "id": 18320,
+      "title": "A Jovem Rainha Vitória",
+      "original_title": "The Young Victoria",
+      "year": "2009",
+      "poster_path": "/2P2zx8zJp2Jcht0sHMyoIN7LFoU.jpg",
+      "found": true
+    },
+    "the place beyond the pines": {
+      "id": 97367,
+      "title": "O Lugar Onde Tudo Termina",
+      "original_title": "The Place Beyond the Pines",
+      "year": "2013",
+      "poster_path": "/lz5LjhkSVY6dsCikHXzVsfMAugB.jpg",
+      "found": true
+    },
+    "what s your number": {
+      "id": 63492,
+      "title": "Qual Seu Número?",
+      "original_title": "What's Your Number?",
+      "year": "2011",
+      "poster_path": "/lEL1HgLx4wmc1tkdpknAfuALiF4.jpg",
+      "found": true
+    },
+    "your name": {
+      "id": 553301,
+      "title": "Your Name",
+      "original_title": "Your Name",
+      "year": "",
+      "poster_path": null,
+      "found": true
+    },
+    "now you see me 2": {
+      "id": 291805,
+      "title": "Truque de Mestre: O 2° Ato",
+      "original_title": "Now You See Me 2",
+      "year": "2016",
+      "poster_path": "/9uCUHxN5MD4vX6q1YEnpL6bQLiw.jpg",
+      "found": true
+    },
+    "i love you beth cooper": {
+      "id": 19840,
+      "title": "Eu Te Amo, Beth Cooper",
+      "original_title": "I Love You, Beth Cooper",
+      "year": "2009",
+      "poster_path": "/pzn7Dud5qTZitgd03XUTw0YB6Lp.jpg",
+      "found": true
+    },
+    "you ve got mail": {
+      "id": 9489,
+      "title": "Mens@gem para Você",
+      "original_title": "You've Got Mail",
+      "year": "1998",
+      "poster_path": "/xWReGRSFuAr7tuPA3k67gtThix1.jpg",
+      "found": true
+    },
+    "this is where i leave you": {
+      "id": 239678,
+      "title": "Sete Dias Sem Fim",
+      "original_title": "This Is Where I Leave You",
+      "year": "2014",
+      "poster_path": "/qDxWCy3bpDcxskGNCWWstSawRzB.jpg",
+      "found": true
+    },
+    "stay as you are": {
+      "id": 31214,
+      "title": "Tentação Proibida",
+      "original_title": "Così come sei",
+      "year": "1978",
+      "poster_path": "/dZhxRzIG0B4G6MFbZNcOOGrEaFQ.jpg",
+      "found": true
+    },
+    "kill your darlings": {
+      "id": 157370,
+      "title": "Versos de um Crime",
+      "original_title": "Kill Your Darlings",
+      "year": "2013",
+      "poster_path": "/51xMcoXlm9gU8U9vsvsA3WhqTZ8.jpg",
+      "found": true
+    },
+    "from beyond": {
+      "id": 14510,
+      "title": "Do Além",
+      "original_title": "From Beyond",
+      "year": "1986",
+      "poster_path": "/syKJiK3k8HwaOJkMx4X62S9i96b.jpg",
+      "found": true
+    },
+    "paranormal activity 2 tokyo night": {
+      "id": 59429,
+      "title": "Atividade Paranormal: Tóquio",
+      "original_title": "パラノーマル・アクティビティ 第2章 TOKYO NIGHT",
+      "year": "2010",
+      "poster_path": "/fu4bPmvK5lSFTHpeb8Y8YcxcFKV.jpg",
+      "found": true
+    },
+    "rio i love you": {
+      "id": 211166,
+      "title": "Rio, Eu Te Amo",
+      "original_title": "Rio, Eu Te Amo",
+      "year": "2014",
+      "poster_path": "/aoS7Lic9IqY5kNWEr6QqxwkUI1t.jpg",
+      "found": true
+    },
+    "promising young woman": {
+      "id": 582014,
+      "title": "Bela Vingança",
+      "original_title": "Promising Young Woman",
+      "year": "2020",
+      "poster_path": "/r7FwclLTWB8i6XfBNTtUsyONlgN.jpg",
+      "found": true
+    },
+    "young adult": {
+      "id": 57157,
+      "title": "Jovens Adultos",
+      "original_title": "Young Adult",
+      "year": "2011",
+      "poster_path": "/1pkq6eD4XxB5Ct1rK82lXzHSLhb.jpg",
+      "found": true
+    },
+    "every which way but loose any which way you can": {
+      "title": "Every Which Way But Loose / Any Which Way You Can",
+      "original_title": "Every Which Way But Loose / Any Which Way You Can",
+      "poster_path": null,
+      "found": false
+    },
+    "yogi bear": {
+      "id": 41515,
+      "title": "Zé Colmeia: O Filme",
+      "original_title": "Yogi Bear",
+      "year": "2010",
+      "poster_path": "/fJznQfkWmN8MDnOvwxrt1UOnEAG.jpg",
+      "found": true
+    },
+    "young guns": {
+      "id": 11967,
+      "title": "Os Jovens Pistoleiros",
+      "original_title": "Young Guns",
+      "year": "1988",
+      "poster_path": "/uVJCEHSKKFsmBXa7leP4qw8tgUu.jpg",
+      "found": true
+    },
+    "i love you man": {
+      "id": 16538,
+      "title": "Eu Te Amo, Cara",
+      "original_title": "I Love You, Man",
+      "year": "2009",
+      "poster_path": "/9aoa4DF5vy6uJVwQHUaBaSkH4ip.jpg",
+      "found": true
+    },
+    "he s just not that into you": {
+      "id": 10184,
+      "title": "Ele Não Está Tão a Fim de Você",
+      "original_title": "He's Just Not That Into You",
+      "year": "2009",
+      "poster_path": "/nUNvLGc3QeywVlRU5LSDj8mAn43.jpg",
+      "found": true
+    },
+    "call me by your name": {
+      "id": 398818,
+      "title": "Me Chame Pelo Seu Nome",
+      "original_title": "Call Me by Your Name",
+      "year": "2017",
+      "poster_path": "/qnf5Onsk236CdE5Lff93IX69gHf.jpg",
+      "found": true
+    },
+    "how to train your dragon": {
+      "id": 1087192,
+      "title": "Como Treinar o Seu Dragão",
+      "original_title": "How to Train Your Dragon",
+      "year": "2025",
+      "poster_path": "/vdvEClt3J8sFWxyMo0Jm7JpouEo.jpg",
+      "found": true
+    },
+    "home": {
+      "id": 228161,
+      "title": "Cada Um na Sua Casa",
+      "original_title": "Home",
+      "year": "2015",
+      "poster_path": "/oPSogYd8PM9XaW8SkiIjPev85Mp.jpg",
+      "found": true
+    },
+    "how do you know": {
+      "id": 42888,
+      "title": "Como Você Sabe",
+      "original_title": "How Do You Know",
+      "year": "2010",
+      "poster_path": "/3kTP5wjaPqAApRdnYobrJziLhAC.jpg",
+      "found": true
+    },
+    "why don t you just die": {
+      "id": 514684,
+      "title": "Por Que Você Não Morre?",
+      "original_title": "Папа, сдохни",
+      "year": "2019",
+      "poster_path": "/nK24ohZ5EciKtPFyvM1ItPPEbeu.jpg",
+      "found": true
+    },
+    "norman the moderate rise and tragic fall of a new york fixer": {
+      "id": 369697,
+      "title": "Norman: Confie em Mim",
+      "original_title": "Norman: The Moderate Rise and Tragic Fall of a New York Fixer",
+      "year": "2016",
+      "poster_path": "/21G6gfTPVzT7no5gSIvxbzFNuRc.jpg",
+      "found": true
+    },
+    "now you see me": {
+      "id": 75656,
+      "title": "Truque de Mestre",
+      "original_title": "Now You See Me",
+      "year": "2013",
+      "poster_path": "/zZyC1mXEs13adcmU2NibCP0W5F6.jpg",
+      "found": true
+    },
+    "gangs of new york": {
+      "id": 3131,
+      "title": "Gangues de Nova York",
+      "original_title": "Gangs of New York",
+      "year": "2002",
+      "poster_path": "/9MSUfsUmOFP0v4HFn1k0faZkH25.jpg",
+      "found": true
+    },
+    "new york i love you": {
+      "id": 12572,
+      "title": "Nova York, Eu Te Amo",
+      "original_title": "New York, I Love You",
+      "year": "2008",
+      "poster_path": "/uJ2TVrEXUPe4tKGoVkvCjbkxyGr.jpg",
+      "found": true
+    },
+    "how to train your dragon 2": {
+      "id": 82702,
+      "title": "Como Treinar o seu Dragão 2",
+      "original_title": "How to Train Your Dragon 2",
+      "year": "2014",
+      "poster_path": "/bj6DeGQeaJa3ert4bjCBqLSZdHz.jpg",
+      "found": true
+    },
+    "how to train your dragon the hidden world": {
+      "id": 166428,
+      "title": "Como Treinar o Seu Dragão 3",
+      "original_title": "How to Train Your Dragon: The Hidden World",
+      "year": "2019",
+      "poster_path": "/5uqxMHM7YLKk6yni4bOE0D6DVz8.jpg",
+      "found": true
+    },
+    "fuga de nova york": {
+      "id": 1103,
+      "title": "Fuga de Nova York",
+      "original_title": "Escape from New York",
+      "year": "1981",
+      "poster_path": "/kvrMjyI5VZiRKP7toOI2ho4t4SY.jpg",
+      "found": true
+    },
+    "while you were sleeping": {
+      "id": 2064,
+      "title": "Enquanto Você Dormia",
+      "original_title": "While You Were Sleeping",
+      "year": "1995",
+      "poster_path": "/hid0NixxCPkoIxTisp82eq3xW7J.jpg",
+      "found": true
+    },
+    "miss you already": {
+      "id": 290762,
+      "title": "Já Estou Com Saudades",
+      "original_title": "Miss You Already",
+      "year": "2015",
+      "poster_path": "/6VaXmG0K8evOJ09vRevT7Aj16jY.jpg",
+      "found": true
+    },
+    "i love you phillip morris": {
+      "id": 8952,
+      "title": "O Golpista do Ano",
+      "original_title": "I Love You Phillip Morris",
+      "year": "2010",
+      "poster_path": "/i0LQDAfveTTw7OLiKQKT6MWyVgr.jpg",
+      "found": true
+    },
+    "p s i love you": {
+      "id": 6023,
+      "title": "P.S. Eu Te Amo",
+      "original_title": "P.S. I Love You",
+      "year": "2007",
+      "poster_path": "/4AZq74AdUrSeaqDVHq7bJg9tlKZ.jpg",
+      "found": true
+    },
+    "beyond outrage": {
+      "id": 121828,
+      "title": "Beyond Outrage",
+      "original_title": "アウトレイジ ビヨンド",
+      "year": "2012",
+      "poster_path": "/qe0d4B1VEIkpPJ9hkY4miC9Ivm3.jpg",
+      "found": true
+    },
+    "o lobo atras da porta": {
+      "id": 214135,
+      "title": "O Lobo Atrás da Porta",
+      "original_title": "O Lobo Atrás da Porta",
+      "year": "2013",
+      "poster_path": "/3FuCmHut4sZurDnVi1HvrBCUFzZ.jpg",
+      "found": true
+    },
+    "beyond the lights": {
+      "id": 241771,
+      "title": "Nos Bastidores da Fama",
+      "original_title": "Beyond the Lights",
+      "year": "2014",
+      "poster_path": "/lD1wNN4dkRCHbkEPu9vCQZh22nd.jpg",
+      "found": true
+    },
+    "home alone 2 lost in new york": {
+      "id": 772,
+      "title": "Esqueceram de Mim 2: Perdido em Nova York",
+      "original_title": "Home Alone 2: Lost in New York",
+      "year": "1992",
+      "poster_path": "/qffLHZU9mU0zqmOISnjir2oDEsR.jpg",
+      "found": true
+    },
+    "the company you keep": {
+      "id": 87496,
+      "title": "Sem Proteção",
+      "original_title": "The Company You Keep",
+      "year": "2012",
+      "poster_path": "/iSjey7V3Y2Ve96a34rSBCXgkVSn.jpg",
+      "found": true
+    },
+    "did you hear about the morgans": {
+      "id": 24438,
+      "title": "Cadê os Morgan?",
+      "original_title": "Did You Hear About the Morgans?",
+      "year": "2009",
+      "poster_path": "/7A6yr34dY8D9Hr9I6IeeJ4JauGb.jpg",
+      "found": true
+    },
+    "catch me if you can": {
+      "id": 640,
+      "title": "Prenda-Me se For Capaz",
+      "original_title": "Catch Me If You Can",
+      "year": "2002",
+      "poster_path": "/pSaqcj3pwTKt34cyn6NrBE7V4eH.jpg",
+      "found": true
+    }
+  }
+}
